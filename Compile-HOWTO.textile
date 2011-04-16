@@ -1,0 +1,17 @@
+*---- UNIX and OSX users ----*<br>
+Unzip or checkout a version of LibreCAD into a directory.<br>
+CD into that directory and follow these instructions:<br>
+
+Build makefile and compile LibreCAD<br>
+
+<pre><code>qmake
+make</code></pre>
+
+NOTE: On systems (Ubuntu??) You might need to run qmake-qt4 instead of just qmake<br>
+
+*---- Windows Users ----*<br>
+
+Download a copy of QT SDk from http://qt.nokia.com/downloads/<br>
+
+After installation, start qtCreator and load LibreCAD.pro,<br>
+from the the build menu select 'Build All'<br>
