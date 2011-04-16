@@ -1,4 +1,4 @@
----- UNIX and OSX users ----
+## UNIX and OSX users
 Unzip or checkout a version of LibreCAD into a directory.
 CD into that directory and follow these instructions:
 
@@ -9,7 +9,7 @@ make
 
 NOTE: On systems (Ubuntu??) You might need to run qmake-qt4 instead of just qmake
 
----- Windows Users ----
+#  Windows Users
 
 Download a copy of QT SDk from http://qt.nokia.com/downloads/
 
