@@ -1,0 +1,8 @@
+# TODO
+
+###This is a page I am collecting idea's of changes that are needed in the program. 
+
+It's NOT whish list of new features. If you have something you like to have added to the program, please use issues system of github.
+If you are planning to change something in LibreCAD you can also add your item here, but please use your initials so we know what your plans are.
+
+- RVT: Let LibreCAD use internally a float for line width instead of the LineWidth enumerate (see rs.h). 
