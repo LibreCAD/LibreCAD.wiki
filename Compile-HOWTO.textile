@@ -7,7 +7,8 @@ Build makefile and compile LibreCAD<br>
 <pre><code>qmake
 make</code></pre>
 
-NOTE: On systems (Ubuntu??) You might need to run qmake-qt4 instead of just qmake<br>
+NOTE: On Fedora and perhaps other systems (Ubuntu?) You<br>
+need to run "qmake-qt4" instead of just "qmake".<br>
 
 *---- Windows Users ----*<br>
 
