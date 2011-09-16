@@ -6,3 +6,4 @@ It's NOT whish list of new features. If you have something you like to have adde
 If you are planning to change something in LibreCAD you can also add your item here, but please use your initials so we know what your plans are.
 
 - RVT: Let LibreCAD use internally a float for line width instead of the LineWidth enumerate (see rs.h). 
+- dxli: clean up hatch, bug#3398712
