@@ -28,7 +28,25 @@ it can be tweaked to be build with
 
 A repository containing the necessary changes is at "github":https://github.com/tin-pot/LibreCAD
 
-Summary of modifications:
+It should be possible to use "Visual Studio with Qt 4.5 (opensource)":http://www.ffuts.org/blog/compile-qt-45-for-visual-studio-using-your-multi-core-processor/
+
+The older (smaller!) Qt 4.3.1 (qt-win-opensource-src-4.3.1.zip) is available "from Nokia via ftp":ftp://ftp.qt.nokia.com/qt/source/
+
+It can be adapted to Visual Studio with acs-4.3.x-patch3.zip from the SourceForge "QtWin":http://sourceforge.net/projects/qtwin/files/Advanced%20compiler%20support/for%204.3.x/ project.
+
+Details are described in Volker Wiendls paper "Qt 4.x unter Windows und Visual Studio .NET 2003" ("PDF, in german":http://www.cs.uni-paderborn.de/fileadmin/Informatik/AG-Domik/teaching/lectures/ws0607_advanced_topics/downloads/qt2003.pdf), here is it in short:
+
+# Unpack Qt in a directory, eg _C:\Qt-4.3.1\_
+# Unpack the acs-4.3.x-patch3.zip into this same directory.
+# This should give you, among others, a batch file _C:\Qt-4.3.1\installpatch43.bat_ (in the same
+directory as Qt's _C:\Qt-4.3.1\changes-4.3.1.txt_ ).
+# Execute this batch file.
+# After that, open a command shell set up for Visual Studio (the _Visual Studio .NET 2003 Command Prompt_ from the Start Menu).
+# Change to the _C:\Qt-4.3.1\_ directory and execute _qtconfigure msvc.net_
+# Reply "yes" to the question if you accept the open source license.
+# Qt should now build.
+
+Summary of modifications in LibreCAD:
 
 * *Emulate some C99 functions:* LibreCAD uses _remainder()_
 and friends form _&lt;math.h&gt;,_ which MSVC does not have and possibly "never will":http://connect.microsoft.com/VisualStudio/feedback/details/375930/tr1-support-was-c99-support. Two files
