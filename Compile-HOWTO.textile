@@ -48,7 +48,7 @@ Details are described in Volker Wiendls paper "Qt 4.x unter Windows und Visual S
 
 *Setting up Visual Studio project files*
 
-The repository includes *.vcproj and *.sln files, so this is not strictly necessary. However, the *.vcproj files can be (re-)created using
+The repository includes _*.vcproj_ and _*.sln_ files, so this is not strictly necessary. However, the _*.vcproj_ files can be (re-)created using
 <pre><code>qmake -recursive -d -tp vc LibreCAD.pro</code></pre>
 
 *Summary of modifications in LibreCAD*
