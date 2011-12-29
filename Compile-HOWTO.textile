@@ -46,6 +46,8 @@ Details are described in Volker Wiendls paper "Qt 4.x unter Windows und Visual S
 # Reply "yes" to the question if you accept the open source license.
 # Qt should now build.
 
+*Setup of Visual Studio project files for LibreCAD*
+
 To build the Visual Studio project files (which is not really needed, as they are in the repository), use
 <pre><code>qmake -recursive -t msvc.net LibreCAD.pro</code></pre>
 
