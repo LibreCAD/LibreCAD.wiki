@@ -46,6 +46,11 @@ Details are described in Volker Wiendls paper "Qt 4.x unter Windows und Visual S
 # Reply "yes" to the question if you accept the open source license.
 # Qt should now build.
 
+*Setting up Visual Studio project files*
+
+The repository includes *.vcproj and *.sln files, so this is not strictly necessary. However, the *.vcproj files can be (re-)created using
+<pre><code>qmake -recursive -d -tp vc LibreCAD.pro</code></pre>
+
 *Summary of modifications in LibreCAD*
 
 * *Emulate some C99 functions:* LibreCAD uses _remainder()_ and friends form _&lt;math.h&gt;,_ which MSVC does not have and possibly "never will":http://connect.microsoft.com/VisualStudio/feedback/details/375930/tr1-support-was-c99-support. Two files
