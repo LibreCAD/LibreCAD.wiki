@@ -29,9 +29,9 @@ A repository containing the necessary changes is at "github":https://github.com/
 
 *Using Qt with Visual Studio*
 
-It should be possible to use "Visual Studio with Qt 4.5 (opensource)":http://www.ffuts.org/blog/compile-qt-45-for-visual-studio-using-your-multi-core-processor/ (I have not tried that yet.)
+It is possible to use "Visual Studio with Qt 4.5 (opensource)":http://www.ffuts.org/blog/compile-qt-45-for-visual-studio-using-your-multi-core-processor/ (Just follow the instructions from that blog over there or in the INSTALL file packed into _qt-win-opensource-src-4.5.3.zip_ .)
 
-The older (smaller!) Qt 4.3.1 ( _qt-win-opensource-src-4.3.1.zip_ ) is still available "from Nokia via ftp":ftp://ftp.qt.nokia.com/qt/source/
+If for whatever reason you want to use the older (smaller!) Qt 4.3.1 ( _qt-win-opensource-src-4.3.1.zip_ ), it is still available "from Nokia via ftp":ftp://ftp.qt.nokia.com/qt/source/
 
 It can be adapted to Visual Studio with the _acs-4.3.x-patch3.zip_ patch file from the SourceForge "QtWin":http://sourceforge.net/projects/qtwin/files/Advanced%20compiler%20support/for%204.3.x/ project.
 
@@ -73,7 +73,7 @@ QT_VERSION 0x040400
 QT_VERSION 0x040500
 _MSC_VER</code></pre>
 
-The LibreCAD source code was cloned from the current "LibreCAD Git repository":https://github.com/LibreCAD/LibreCAD git (around 2011-12-29T14:40+0100) and I'll try to keep it up to date.
+The LibreCAD source code was cloned from the current "LibreCAD Git repository":https://github.com/LibreCAD/LibreCAD git (around 2011-12-29T14:40+0100) and I'll try to keep it up to date (For MSVC, probably not for Qt 4.3).
 
-Of course, all modifications should automatically be ignored by means of preprocessor magic when building without _EMU_C99_ rsp with Qt 4.5 - but this needs testing ...
+Of course, all modifications should automatically be ignored by means of preprocessor magic when building without _EMU_C99_ , and the same source builds with with Qt 4.5.
 
