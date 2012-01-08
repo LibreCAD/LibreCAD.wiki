@@ -4,7 +4,7 @@ CD into that directory and follow these instructions:<br>
 
 Build makefile and compile LibreCAD<br>
 
-<pre><code>qmake
+<pre><code>qmake librecad.pro
 make</code></pre>
 
 NOTE: On Fedora and perhaps other systems (Ubuntu?) You<br>
