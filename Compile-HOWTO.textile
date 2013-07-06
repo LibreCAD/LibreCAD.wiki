@@ -9,6 +9,9 @@ make</code></pre>
 
 NOTE: On Fedora and perhaps other systems (Ubuntu?) You<br>
 need to run "qmake-qt4" instead of just "qmake".<br>
+And maybe you must install these packages:<br />
+_qtmake-qt4_,_libqt4-dev_ and _libqt4-dev-bin_<br />
+
 
 *---- Windows Users ----*<br>
 
