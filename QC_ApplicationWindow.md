@@ -1,11 +1,11 @@
 ## Facts
 - subclass of QMainWindow
 - initializes widgets
-- slots for non-drawing actions
+- has slots for non-drawing actions
 
 ## Object Tree
 This was produced in debug mode using `dumpObjectTree`.
-Commit: https://github.com/LibreCAD/LibreCAD/commit/58afc32ac8a3da5f3f3c79af541d15f79fdeb9e5
+10/22/15 ([commit][1])
 ```
 QC_ApplicationWindow:: 
     QDockWidget::BlockDW 
@@ -1013,7 +1013,7 @@ QC_ApplicationWindow::
 
 ## Object Info
 This was produced in debug mode using `dumpObjectInfo`.
-Commit: https://github.com/LibreCAD/LibreCAD/commit/58afc32ac8a3da5f3f3c79af541d15f79fdeb9e5
+10/22/15 ([commit][1])
 ```
 OBJECT QC_ApplicationWindow::unnamed
   SIGNALS OUT
@@ -1137,3 +1137,5 @@ OBJECT QC_ApplicationWindow::unnamed
           <-- QG_BlockWidget::Block slotFocus()
           <-- QG_LayerWidget::Layer slotFocus()
 ```
+
+[1]:https://github.com/LibreCAD/LibreCAD/commit/58afc32ac8a3da5f3f3c79af541d15f79fdeb9e5
