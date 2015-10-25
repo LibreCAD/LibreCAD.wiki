@@ -5,62 +5,9 @@
 
 ## Object Tree
 This was produced in debug mode using `dumpObjectTree`.
-10/22/15 ([commit][1])
+10/25/15 ([commit][1])
 ```
 QC_ApplicationWindow:: 
-    QDockWidget::BlockDW 
-        QDockWidgetLayout:: 
-        QDockWidgetTitleButton::qt_dockwidget_floatbutton 
-        QDockWidgetTitleButton::qt_dockwidget_closebutton 
-        QAction:: 
-        QG_BlockWidget::Block 
-            QTableView:: 
-                QWidget::qt_scrollarea_viewport 
-                QWidget::qt_scrollarea_vcontainer 
-                    QScrollBar:: 
-                    QBoxLayout:: 
-                QStyledItemDelegate:: 
-                QHeaderView:: 
-                    QWidget::qt_scrollarea_viewport 
-                    QWidget::qt_scrollarea_hcontainer 
-                        QScrollBar:: 
-                        QBoxLayout:: 
-                    QWidget::qt_scrollarea_vcontainer 
-                        QScrollBar:: 
-                        QBoxLayout:: 
-                    QItemSelectionModel:: 
-                QHeaderView:: 
-                    QWidget::qt_scrollarea_viewport 
-                    QWidget::qt_scrollarea_hcontainer 
-                        QScrollBar:: 
-                        QBoxLayout:: 
-                    QWidget::qt_scrollarea_vcontainer 
-                        QScrollBar:: 
-                        QBoxLayout:: 
-                    QItemSelectionModel:: 
-                QTableCornerButton:: 
-                QItemSelectionModel:: 
-                QWidget::qt_scrollarea_hcontainer 
-                    QScrollBar:: 
-                    QBoxLayout:: 
-            QVBoxLayout:: 
-                QHBoxLayout:: 
-                QHBoxLayout:: 
-            QToolButton:: 
-            QToolButton:: 
-            QToolButton:: 
-            QToolButton:: 
-            QToolButton:: 
-            QToolButton:: 
-            QToolButton:: 
-            QToolButton:: 
-            QToolButton:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
     QMainWindowLayout::_layout 
     QRubberBand::qt_rubberband 
     QG_ActionHandler:: 
@@ -139,8 +86,53 @@ QC_ApplicationWindow::
             QLineEdit:: 
                 QWidgetLineControl:: 
         QPropertyAnimation:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
+    QDockWidget::BlockDW 
+        QDockWidgetLayout:: 
+        QDockWidgetTitleButton::qt_dockwidget_floatbutton 
+        QDockWidgetTitleButton::qt_dockwidget_closebutton 
+        QAction:: 
+        QG_BlockWidget::Block 
+            QTableView:: 
+                QWidget::qt_scrollarea_viewport 
+                QWidget::qt_scrollarea_vcontainer 
+                    QScrollBar:: 
+                    QBoxLayout:: 
+                QStyledItemDelegate:: 
+                QHeaderView:: 
+                    QWidget::qt_scrollarea_viewport 
+                    QWidget::qt_scrollarea_hcontainer 
+                        QScrollBar:: 
+                        QBoxLayout:: 
+                    QWidget::qt_scrollarea_vcontainer 
+                        QScrollBar:: 
+                        QBoxLayout:: 
+                    QItemSelectionModel:: 
+                QHeaderView:: 
+                    QWidget::qt_scrollarea_viewport 
+                    QWidget::qt_scrollarea_hcontainer 
+                        QScrollBar:: 
+                        QBoxLayout:: 
+                    QWidget::qt_scrollarea_vcontainer 
+                        QScrollBar:: 
+                        QBoxLayout:: 
+                    QItemSelectionModel:: 
+                QTableCornerButton:: 
+                QItemSelectionModel:: 
+                QWidget::qt_scrollarea_hcontainer 
+                    QScrollBar:: 
+                    QBoxLayout:: 
+            QVBoxLayout:: 
+                QHBoxLayout:: 
+                QHBoxLayout:: 
+            QToolButton:: 
+            QToolButton:: 
+            QToolButton:: 
+            QToolButton:: 
+            QToolButton:: 
+            QToolButton:: 
+            QToolButton:: 
+            QToolButton:: 
+            QToolButton:: 
         QPropertyAnimation:: 
         QPropertyAnimation:: 
     QDockWidget::LibraryDW 
@@ -182,10 +174,6 @@ QC_ApplicationWindow::
             QPushButton:: 
         QPropertyAnimation:: 
         QPropertyAnimation:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
     QTabBar:: 
         QToolButton:: 
         QToolButton:: 
@@ -212,7 +200,6 @@ QC_ApplicationWindow::
                     QTextDocument:: 
                         QTextDocumentLayout:: 
                             QTextImageHandler:: 
-                        QTextFrame:: 
                 QAction:: 
                 QAction:: 
                 QAction:: 
@@ -220,8 +207,6 @@ QC_ApplicationWindow::
             QFrame::line1 
             QG_CommandEdit::leCommand 
                 QWidgetLineControl:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
     QActionGroup:: 
         QAction:: 
         QAction:: 
@@ -435,6 +420,8 @@ QC_ApplicationWindow::
         QToolButton:: 
         QWidgetAction:: 
         QToolButton:: 
+        QPropertyAnimation:: 
+        QPropertyAnimation:: 
     QToolBar::file_toolbar 
         QToolBarLayout:: 
         QToolBarExtension::qt_toolbar_ext_button 
@@ -510,8 +497,6 @@ QC_ApplicationWindow::
             QToolButton:: 
             QToolButton:: 
             QToolButton:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
         QPropertyAnimation:: 
     QToolBar::line_toolbar 
         QToolBarLayout:: 
@@ -668,6 +653,8 @@ QC_ApplicationWindow::
         QToolButton:: 
         QToolButton:: 
         QToolButton:: 
+        QPropertyAnimation:: 
+        QPropertyAnimation:: 
     LC_DockWidget::dock_modify 
         QDockWidgetLayout:: 
         QDockWidgetTitleButton::qt_dockwidget_floatbutton 
@@ -695,8 +682,6 @@ QC_ApplicationWindow::
             QToolButton:: 
             QToolButton:: 
             QToolButton:: 
-        QPropertyAnimation:: 
-        QPropertyAnimation:: 
     QG_SnapToolBar::snap_toolbar 
         QToolBarLayout:: 
         QToolBarExtension::qt_toolbar_ext_button 
@@ -831,7 +816,6 @@ QC_ApplicationWindow::
         QToolButton:: 
         QPropertyAnimation:: 
         QPropertyAnimation:: 
-        QPropertyAnimation:: 
     LC_DockWidget::dock_line 
         QDockWidgetLayout:: 
         QDockWidgetTitleButton::qt_dockwidget_floatbutton 
@@ -901,6 +885,7 @@ QC_ApplicationWindow::
             QToolButton:: 
         QPropertyAnimation:: 
         QPropertyAnimation:: 
+    QG_RecentFiles:: 
     QStatusBar:: 
         QSizeGrip:: 
         QG_CoordinateWidget::coordinates 
@@ -955,9 +940,36 @@ QC_ApplicationWindow::
     QAction:: 
     QAction:: 
     QAction:: 
-    QTabBar:: 
-        QToolButton:: 
-        QToolButton:: 
+    QFrame:: 
+        QVBoxLayout:: 
+        QMdiArea:: 
+            QWidget::qt_scrollarea_hcontainer 
+                QScrollBar:: 
+                QBoxLayout:: 
+            QWidget::qt_scrollarea_vcontainer 
+                QScrollBar:: 
+                QBoxLayout:: 
+            QWidget:: 
+                QC_MDIWindow:: 
+                    QMenu:: 
+                        QAction:: 
+                        QAction:: 
+                        QAction:: 
+                        QAction:: 
+                        QAction:: 
+                        QAction:: 
+                        QAction:: 
+                        QAction:: 
+                        QAction:: 
+                    QObject:: 
+                    QVBoxLayout:: 
+                    QG_GraphicView::graphicview 
+                        RS_EventHandler:: 
+                        RS_Grid:: 
+                        QG_ScrollBar:: 
+                        QG_ScrollBar:: 
+                        QGridLayout:: 
+                        QLabel:: 
         QPropertyAnimation:: 
         QPropertyAnimation:: 
     QTimer::autosave 
@@ -973,47 +985,15 @@ QC_ApplicationWindow::
         QToolButton:: 
         QToolButton:: 
         QPropertyAnimation:: 
-    QFrame:: 
-        QVBoxLayout:: 
-        QMdiArea:: 
-            QWidget::qt_scrollarea_hcontainer 
-                QScrollBar:: 
-                QBoxLayout:: 
-            QWidget::qt_scrollarea_vcontainer 
-                QScrollBar:: 
-                QBoxLayout:: 
-            QWidget:: 
-                QMdiSubWindow:: 
-                    QMenu:: 
-                        QAction:: 
-                        QAction:: 
-                        QAction:: 
-                        QAction:: 
-                        QAction:: 
-                        QAction:: 
-                        QAction:: 
-                        QAction:: 
-                        QAction:: 
-                    QObject:: 
-                    QVBoxLayout:: 
-                    QC_MDIWindow:: 
-                        QMainWindowLayout::_layout 
-                        QRubberBand::qt_rubberband 
-                        QG_GraphicView::graphicview 
-                            RS_EventHandler:: 
-                            RS_Grid:: 
-                            QG_ScrollBar:: 
-                            QG_ScrollBar:: 
-                            QGridLayout:: 
-                            QLabel:: 
-                            QPropertyAnimation:: 
-        QPropertyAnimation:: 
+    QTabBar:: 
+        QToolButton:: 
+        QToolButton:: 
         QPropertyAnimation:: 
 ```
 
 ## Object Info
 This was produced in debug mode using `dumpObjectInfo`.
-10/22/15 ([commit][1])
+10/25/15 ([commit][1])
 ```
 OBJECT QC_ApplicationWindow::unnamed
   SIGNALS OUT
@@ -1138,4 +1118,4 @@ OBJECT QC_ApplicationWindow::unnamed
           <-- QG_LayerWidget::Layer slotFocus()
 ```
 
-[1]:https://github.com/LibreCAD/LibreCAD/commit/58afc32ac8a3da5f3f3c79af541d15f79fdeb9e5
+[1]:https://github.com/LibreCAD/LibreCAD/commit/1eeaf081020c8022ff0df72ebc72b3df2def85e3
