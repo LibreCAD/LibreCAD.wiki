@@ -4,13 +4,19 @@ CD into that directory and follow these instructions:<br>
 
 Build makefile and compile LibreCAD<br>
 
-<pre><code>qmake librecad.pro
+<pre><code>qmake -r librecad.pro
 make</code></pre>
 
 NOTE: On Fedora and perhaps other systems (Ubuntu?) You<br>
-need to run "qmake-qt4" instead of just "qmake".<br>
+need to run "qmake-qt4" or "qmake-qt5" instead of just "qmake".<br>
 And maybe you must install these packages:<br />
 _qtmake-qt4_, _libqt4-dev_ and _libqt4-dev-bin_<br />
+
+On debian like systems (including Ubuntu and and ubuntu based), you may install building dependency by
+
+<pre><code>sudo apt-get build-dep librecad
+</code></pre>
+
 
 
 *---- Windows Users ----*<br>
