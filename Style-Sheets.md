@@ -1,6 +1,8 @@
 ## Styles
 In "Widget Options" you can choose a style; the style list is dependent on your operating system and the version of Qt used to build LibreCAD. For example on Windows 7 and using Qt 5 the list is: `("Windows", "WindowsXP", "WindowsVista", "Fusion")`
 
+http://blog.qt.io/blog/2012/10/30/cleaning-up-styles-in-qt5-and-adding-fusion/
+
 ## Style Sheets
 You can modify any style with a "Style Sheet". http://doc.qt.io/qt-5/stylesheet.html  
 It is recommended that you use the "Fusion" style (Qt 5) as a base, because it is intended to be a cross platform style.
@@ -19,9 +21,11 @@ Here is an editor with qss syntax highlighting and a preview area: https://sourc
 
 A style sheet can be as simple as: `QMenu { font-size: 16px; }`
 
-alpha.qss a modification of the Fusion style (work in progress):
+Save this as alpha.qss, and then choose it in "Widget Options":
 
 ```
+/* alpha.qss v.01 a modification of the Fusion style */
+
 QMenu 
 {
 	padding: 4px;
