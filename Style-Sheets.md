@@ -15,6 +15,10 @@ After you set a style sheet you can edit it & save and then switch back to Libre
 * Check out the widget specific examples at: http://doc.qt.io/qt-5/stylesheet-examples.html
 [1]:http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-property-types
 
+You can ask for help on the [LibreCAD forum][2] or any [Qt forum][3].
+[2]:http://forum.librecad.org/Nightly-Builds-Master-Branch-f5712422.html
+[3]:http://www.qtcentre.org/forum.php
+
 Here is an editor with qss syntax highlighting and a preview area: https://sourceforge.net/projects/qsseditor/
 
 ## Examples
