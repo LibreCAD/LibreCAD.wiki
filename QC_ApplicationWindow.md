@@ -1,7 +1,11 @@
-## Facts
-- subclass of QMainWindow
-- initializes widgets
-- has slots for non-drawing actions
+QC_ApplicationWindow inherits MainWindowX, which is an extension of QMainWindow. All widget creation happens when the constructor of this class is called.  
+
+Uses:
+* managing widgets
+* receiving / relaying signals from widgets
+* loading / saving settings
+* other things that can probably be moved
+
 
 ## Object Tree
 This was produced in debug mode using `dumpObjectTree`.
