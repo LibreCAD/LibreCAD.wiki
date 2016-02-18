@@ -45,6 +45,7 @@ Qt Assistant also comes with the package and is documentation in the form of a p
 - http://doc.qt.io/qt-4.8/signalsandslots.html
 - http://doc.qt.io/qt-4.8/widgets-and-layouts.html
 - http://doc.qt.io/qt-4.8/internationalization.html
+- http://doc.qt.io/qt-5/qtdesigner-manual.html
 
 **Essential classes**
 
