@@ -2,6 +2,15 @@ LibreCAD is written in C++11 and is mostly using
 the Qt 4 framework with a bit of Qt 5.  
 Hopefully we will be dropping Qt 4 by the end of the year (2016);  
 so that we can take advantage of Qt 5 features and C++14.  
+
+### Git... the source
+
+- https://help.github.com/articles/fork-a-repo/
+- https://git-scm.com/downloads/guis
+- http://stackoverflow.com/tags/git/info
+
+### Requirements
+
 Other than Qt the only requirement is [boost](http://www.boost.org/);  
 although you need freetype for the tff2lff command line tool.
 
