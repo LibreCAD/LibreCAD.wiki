@@ -60,6 +60,7 @@ Qt Assistant also comes with the package and is documentation in the form of a p
 
 - http://doc.qt.io/qt-4.8/qapplication.html
 - http://doc.qt.io/qt-4.8/qmainwindow.html
+- http://doc.qt.io/qt-4.8/qmdiarea.html
 - http://doc.qt.io/qt-4.8/qsettings.html
 - http://doc.qt.io/qt-4.8/qaction.html
 - http://doc.qt.io/qt-4.8/qobject.html
