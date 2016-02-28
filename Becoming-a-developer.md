@@ -32,8 +32,8 @@ $ sudo xcodebuild -license
 Remove `-beta` if you are not using a beta version.
 
 You can suppress the 50k compiler warnings by adding   
-`QMAKE_CXXFLAGS_WARN_ON = -Wno-inconsistent-missing-override`
-to src.pro
+`QMAKE_CXXFLAGS_WARN_ON = -Wno-inconsistent-missing-override`  
+to custom.pri (a file you make and save in librecad/src).
 
 Boost and freetype can be installed with Macports.
 
