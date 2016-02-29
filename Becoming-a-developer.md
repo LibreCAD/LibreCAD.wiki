@@ -5,9 +5,7 @@ so that we can take advantage of Qt 5 features and C++14.
 
 ### Git... the source
 
-- https://help.github.com/articles/fork-a-repo/
-- https://git-scm.com/downloads/guis
-- http://stackoverflow.com/tags/git/info
+- https://github.com/LibreCAD/LibreCAD/wiki/Git-and-GitHub
 
 ### Requirements
 
