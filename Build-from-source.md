@@ -144,6 +144,7 @@ yum groupinstall 'Desktop Platform Development' 'Development tools'
 
 ```bash
 yum install qt-devel boost-devel muParser-devel
+yum builddep librecad
 ```
 
 will install the necessary build dependencies.
