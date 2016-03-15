@@ -99,11 +99,11 @@ This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "L
 Users of Ubuntu/Debian and derivatives
 --------------------------------------
 
-Make sure you have the Qt development packages installed. For to install Qt version 4, run the following commands:
+Make sure you have the Qt development packages installed. To install Qt version 5, run the following commands:
 
 ```
-$ sudo apt-get install g++ gcc make git-core libqt4-dev qt4-qmake libqt4-help \
-qt4-dev-tools libboost-all-dev libmuparser-dev libfreetype6-dev pkg-config
+$ sudo apt-get install g++ gcc make git-core qtbase5-dev libqt5svg5-dev qttools5-dev
+ qtchooser qttools5-dev-tools libboost-all-dev libmuparser-dev libfreetype6-dev pkg-config
 ```
 
 Alternatively, you make sure you have deb-src lines enabled in your sources.list file, and run,
@@ -118,12 +118,12 @@ http://www.librecad.org/2010/10/debian-64-bit-and-ubuntu-compile-how-to/
 For git see also:
 http://librecad.org/cms/home/from-source/linux.html
 
-LibreCAD builds with both Qt4 and Qt5. Note that you will most likely need to run __qmake-qt4__ or __qmake-qt5__ instead of just __qmake__.
+LibreCAD builds with both Qt4 and Qt5. If you want to build for Qt5, install the qt5-default package (```apt-get install qt5-default```) or use qtchooser (e.g., ```qtchooser -qt5```) to set up your development environment.
 
 After the installation of dependency packages, download the LibreCAD source from the official [LibreCAD repository](https://github.com/LibreCAD/LibreCAD), and run the following commands in the top folder of the downloaded LibreCAD source code:
 
 ```bash
-qmake-qt4 -r
+qmake -r
 make
 ```
 
