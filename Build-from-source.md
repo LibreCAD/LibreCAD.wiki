@@ -101,24 +101,19 @@ Users of Ubuntu/Debian and derivatives
 
 Make sure you have the Qt development packages installed. To install Qt version 5, run the following commands:
 
-```
-$ sudo apt-get install g++ gcc make git-core qtbase5-dev libqt5svg5-dev qttools5-dev
- qtchooser qttools5-dev-tools libboost-all-dev libmuparser-dev libfreetype6-dev pkg-config
+```bash
+$ sudo apt-get install g++ gcc make git-core qtbase5-dev libqt5svg5-dev\
+ qttools5-dev qtchooser qttools5-dev-tools libmuparser-dev librsvg2-bin\
+ libboost-dev libfreetype6-dev libicu-dev pkg-config
 ```
 
-Alternatively, you make sure you have deb-src lines enabled in your sources.list file, and run,
-
-```
-$ sudo apt-get build-dep librecad
-```
+You also have to either install the qt5-default package (```apt-get install qt5-default```) or use qtchooser prior to running qmake (e.g., ```qtchooser -qt5```).
 
 For SVN see also: 
 http://www.librecad.org/2010/10/debian-64-bit-and-ubuntu-compile-how-to/
 
 For git see also:
 http://librecad.org/cms/home/from-source/linux.html
-
-LibreCAD builds with both Qt4 and Qt5. If you want to build for Qt5, install the qt5-default package (```apt-get install qt5-default```) or use qtchooser (e.g., ```qtchooser -qt5```) to set up your development environment.
 
 After the installation of dependency packages, download the LibreCAD source from the official [LibreCAD repository](https://github.com/LibreCAD/LibreCAD), and run the following commands in the top folder of the downloaded LibreCAD source code:
 
