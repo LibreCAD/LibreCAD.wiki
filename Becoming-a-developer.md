@@ -35,12 +35,18 @@ to custom.pri (a file you make and save in librecad/src).
 
 Boost and freetype can be installed with Macports.
 
+You will need to run `macdeployqt` after building to complete the App.  
+http://doc.qt.io/qt-5/osx-deployment.html
+
 ### Qt
 
 Download an appropriate offline installer from http://www.qt.io/download-open-source/  
 hint: look for the "view all downloads" link
 
-Open librecad.pro in Qt Creator.
+Open librecad.pro in Qt Creator.  
+Go to the 'Projects' side tab, and uncheck 'Shadow build'.  
+You can improve build speed by adding -j to the make arguments.  
+Use -j3 if you want to use your computer during building.
 
 Qt Assistant also comes with the package and is documentation in the form of a program.
 
