@@ -18,3 +18,4 @@
 - https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
 - https://help.github.com/articles/syncing-a-fork/
 - https://help.github.com/articles/using-pull-requests/
+- http://stackoverflow.com/tags/git/info
