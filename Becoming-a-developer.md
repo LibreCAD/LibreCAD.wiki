@@ -13,8 +13,11 @@ Other than Qt the only requirement is [boost](http://www.boost.org/);
 although you need freetype for the tff2lff command line tool.
 
 **Windows Specific**  
-On Windows you will need to add the boost path to custom.pro (or .pri):  
-`BOOST_LIBDIR = C:/boost/boost_1_60_0/`
+On Windows you will need to add the boost path to librecad/src/custom.pro (or .pri):  
+```
+BOOST_DIR = C:/boost/boost_1_60_0/
+BOOST_LIBDIR = C:/boost/boost_1_60_0/
+```
 
 **OS X Specific**  
 On OS X you also need to download [XCode][1] to build with Qt Creator / Clang.  
