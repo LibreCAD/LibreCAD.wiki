@@ -1,4 +1,4 @@
-Both wiki's need updating; therefore, it is recommended that you also check:  
+Both wikis need updating; therefore, it is recommended that you also check:  
 http://wiki.librecad.org/index.php/Build_from_source
 
 For information about getting the source code, github and git read:  
@@ -180,10 +180,10 @@ Building steps are also given at our wiki page:
 
 A sample build batch file is included as scripts/build-windows.bat. If successful, this building script generates a Windows installer file using NSIS(http://nsis.sourceforge.net/Main_Page). 
 
-- Download a copy of Qt SDK,  5.4.1 for example from http://qt-project.org/downloads 
+- Download Qt from http://www.qt.io/download-open-source/
 
 - Download boost, from https://sourceforge.net/projects/boost/files/boost/
-- unzip into C:\boost\, for example C:\boost\1_53_0 (in this directory you will find boost root directory, INSTALL, index, Jamroot etc.. etc).
+- unzip into C:\boost\, for example C:\boost\1_60_0 (in this directory you will find boost root directory, INSTALL, index, Jamroot etc.. etc).
 
 Start Qt Creator and load LibreCAD.pro, from the build menu select "Build All".
 
