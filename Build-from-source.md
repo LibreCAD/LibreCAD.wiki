@@ -1,5 +1,8 @@
-Note that this article might need to be updated; and you might find more appropriate instructions:  
+Both wiki's need updating; therefore, it is recommended that you also check:  
 http://wiki.librecad.org/index.php/Build_from_source
+
+For information about getting the source code, github and git read:  
+https://github.com/LibreCAD/LibreCAD/wiki/Git-and-GitHub
 
 If you want to become a developer you will also want to read:  
 https://github.com/LibreCAD/LibreCAD/wiki/Becoming-a-developer
