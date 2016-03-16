@@ -109,12 +109,6 @@ $ sudo apt-get install g++ gcc make git-core qtbase5-dev libqt5svg5-dev\
 
 You also have to either install the qt5-default package (```apt-get install qt5-default```) or use qtchooser prior to running qmake (e.g., ```qtchooser -qt5```).
 
-For SVN see also: 
-http://www.librecad.org/2010/10/debian-64-bit-and-ubuntu-compile-how-to/
-
-For git see also:
-http://librecad.org/cms/home/from-source/linux.html
-
 After the installation of dependency packages, download the LibreCAD source from the official [LibreCAD repository](https://github.com/LibreCAD/LibreCAD), and run the following commands in the top folder of the downloaded LibreCAD source code:
 
 ```bash
@@ -122,7 +116,7 @@ qmake -r
 make
 ```
 
-as described in section [Generic Unix Users](#Generic Unix Users).
+as described in section [Generic Unix Users](#generic-unix-users).
 
 Users of Red Hat and similar distibutions
 -----------------------------------------
