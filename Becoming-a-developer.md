@@ -48,8 +48,9 @@ hint: look for the "view all downloads" link
 
 Open librecad.pro in Qt Creator.  
 Go to the 'Projects' side tab, and uncheck 'Shadow build'.  
-You can improve build speed by adding -j to the make arguments.  
-Use -j3 if you want to use your computer during building.
+You can improve build speed by adding [-j][2] to the make arguments.  
+Using -j3 on a quad core i5 builds in a little under 3 minutes with clang.
+[2]:http://unix.stackexchange.com/a/208569
 
 Qt Assistant also comes with the package and is documentation in the form of a program.
 
