@@ -7,8 +7,18 @@ https://github.com/LibreCAD/LibreCAD/wiki/Git-and-GitHub
 If you want to become a developer you will also want to read:  
 https://github.com/LibreCAD/LibreCAD/wiki/Becoming-a-developer
 
-OS X and Homebrew
-----------
+**Table of Contents**
+
+1. [OS X](#os-x)
+2. [Debian, Ubuntu and other derivatives](#debian-ubuntu-and-other-derivatives)
+3. [Red Hat and similar distributions](#red-hat-and-similar-distributions)
+4. [FreeBSD](#freebsd)
+5. [Windows](#windows)
+6. [Generic Unix](#generic-unix)
+
+## OS X
+
+### Homebrew
 
 Install Homebrew from [http://brew.sh/](http://brew.sh/).
 
@@ -72,8 +82,7 @@ cd LibreCAD
 
 This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
 
-OS X and MacPorts
------------------
+### MacPorts
 
 install MacPorts from [http://www.macports.org/](http://www.macports.org/)
 
@@ -99,8 +108,8 @@ cd LibreCAD
 
 This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
 
-Users of Ubuntu/Debian and derivatives
---------------------------------------
+## Debian, Ubuntu and other derivatives
+
 
 Make sure you have the Qt development packages installed. To install Qt version 5, run the following commands:
 
@@ -121,8 +130,7 @@ make
 
 as described in section [Generic Unix Users](#generic-unix-users).
 
-Users of Red Hat and similar distibutions
------------------------------------------
+## Red Hat and similar distributions
 
 Install Qt, Boost and muParser development packages for your respective distribution;
 [EPEL](https://fedoraproject.org/wiki/EPEL) and similar repositories may come handy if
@@ -143,8 +151,7 @@ will install the necessary build dependencies.
 
 Building of LibreCAD in Red Hat is similar to the building procedure described in the [Ubuntu](#Users of Ubuntu/Debian and derivatives) section.
 
-FreeBSD users
--------------
+## FreeBSD
 
 * Building with Qt version5:
 - Install
@@ -171,8 +178,7 @@ qmake-qt4 -r && make
 
 The executable is generated at __unix/librecad__
 
-Windows Users
--------------
+## Windows
 
 Building steps are also given at our wiki page:
 
@@ -187,11 +193,10 @@ A sample build batch file is included as scripts/build-windows.bat. If successfu
 
 Start Qt Creator and load LibreCAD.pro, from the build menu select "Build All".
 
-###Windows Building from Command Line###
+### Windows Building from Command Line
 __scritps/build-windows.bat__ batch file for automatic building is supplied. Read [Building Windows by command line](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source#Building_Windows_by_command_line) for more details.
 
-Generic Unix Users
-------------------
+## Generic Unix
 
 Install necessary dependecy: Qt, boost, muParser (see [http://wiki.librecad.org](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source) for details).
 
