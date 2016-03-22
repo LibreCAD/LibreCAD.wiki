@@ -36,7 +36,10 @@ You can suppress the 50k compiler warnings by adding
 `QMAKE_CXXFLAGS_WARN_ON = -Wno-inconsistent-missing-override`  
 to custom.pri (a file you make and save in librecad/src).
 
-Boost and freetype can be installed with Macports.
+You can get the latest version of Boost by using [Homebrew][1].
+[1]:http://brew.sh/
+
+`brew install boost`
 
 You will need to run `macdeployqt` after building to complete the App.  
 http://doc.qt.io/qt-5/osx-deployment.html
