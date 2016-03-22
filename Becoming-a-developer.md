@@ -36,8 +36,8 @@ You can suppress the 50k compiler warnings by adding
 `QMAKE_CXXFLAGS_WARN_ON = -Wno-inconsistent-missing-override`  
 to custom.pri (a file you make and save in librecad/src).
 
-You can get the latest version of Boost by using [Homebrew][1].
-[1]:http://brew.sh/
+You can get the latest version of Boost by using [Homebrew][2].
+[2]:http://brew.sh/
 
 `brew install boost`
 
@@ -51,9 +51,9 @@ hint: look for the "view all downloads" link
 
 Open librecad.pro in Qt Creator.  
 Go to the 'Projects' side tab, and uncheck 'Shadow build'.  
-You can improve build speed by adding [-j][2] to the make arguments.  
+You can improve build speed by adding [-j][3] to the make arguments.  
 Using -j3 on a quad core i5 builds in a little under 3 minutes with clang.
-[2]:http://unix.stackexchange.com/a/208569
+[3]:http://unix.stackexchange.com/a/208569
 
 Qt Assistant also comes with the package and is documentation in the form of a program.
 
