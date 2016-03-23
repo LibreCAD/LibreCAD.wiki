@@ -48,6 +48,8 @@ http://doc.qt.io/qt-5/osx-deployment.html
 
 Download an appropriate offline installer from http://www.qt.io/download-open-source/  
 hint: look for the "view all downloads" link
+Windows users will want to get the [MinGW version.]
+(http://download.qt.io/official_releases/qt/5.6/5.6.0/qt-opensource-windows-x86-mingw492-5.6.0.exe)
 
 Open librecad.pro in Qt Creator.  
 Go to the 'Projects' side tab, and uncheck 'Shadow build'.  
