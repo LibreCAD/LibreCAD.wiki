@@ -9,104 +9,12 @@ https://github.com/LibreCAD/LibreCAD/wiki/Becoming-a-developer
 
 **Table of Contents**
 
-1. [OS X](#os-x)
-2. [Debian, Ubuntu and other derivatives](#debian-ubuntu-and-other-derivatives)
-3. [Red Hat and similar distributions](#red-hat-and-similar-distributions)
-4. [FreeBSD](#freebsd)
-5. [Windows](#windows)
-6. [Generic Unix](#generic-unix)
-
-## OS X
-
-### Homebrew
-
-Install Homebrew from [http://brew.sh/](http://brew.sh/).
-
-```bash
-gcc --version # you'll need gcc 4.4 or newer. If yours is older:
-```
-
-```bash
-brew tap homebrew/versions
-```
-
-```bash
-brew options gcc48
-```
-
-```bash
-brew install [flags] gcc48
-```
-
-```bash
-mkdir ~/bin
-```
-
-```bash
-cd ~/bin
-```
-
-```bash
-ln -s /usr/local/bin/gcc-4.8 gcc
-```
-
-```bash
-ln -s /usr/local/bin/g++-4.8 g++
-```
-
-```bash
-ln -s /usr/local/bin/gcc-ar-4.8 gcc-ar
-```
-
-```bash
-ln -s /usr/local/bin/gcc-nm-4.8 gcc-nm
-```
-
-```bash
-ln -s /usr/local/bin/gcc-ranlib-4.8 gcc-ranlib
-```bash
-source ~/.bashrc
-```bash
-gcc --version # make sure it's 4.8, as installed and configured in the previous step. if it's not, ~/bin might not be on your path
-```
-
-```bash
-brew install boost qt
-```
-
-Unzip or checkout a version of LibreCAD into a directory.
-```bash
-cd LibreCAD
-./scripts/build-osx.sh
-```
-
-This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
-
-### MacPorts
-
-install MacPorts from [http://www.macports.org/](http://www.macports.org/)
-
-You can install LibreCad using MacPorts by:
-`$ sudo port install librecad`
-
-You can build LibreCAD manually by following steps:
-
-Install QT and a new gcc, which should have a version 4.4 or later.
-
-Install a version of Qt and boost, for example
-`$ sudo port install gcc46 qt4-creator-mac qt4-mac boost`
-
-Select the right compiler, as LibreCAD doesn't build with the default llvm-gcc42,
-`$ sudo port select --set gcc mp-gcc46`
-
-Unzip or checkout a version of LibreCAD into a directory.
-
-```
-cd LibreCAD
-./scripts/build-osx.sh
-```
-
-This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
+1. [Debian, Ubuntu and other derivatives](#debian-ubuntu-and-other-derivatives)
+2. [Red Hat and similar distributions](#red-hat-and-similar-distributions)
+3. [FreeBSD](#freebsd)
+4. [Windows](#windows)
+5. [Generic Unix](#generic-unix)
+6. [OS X](#os-x)
 
 ## Debian, Ubuntu and other derivatives
 
@@ -216,3 +124,95 @@ make
 ```
 
 The executable is generated at __unix/librecad__
+
+## OS X
+
+### Homebrew
+
+Install Homebrew from [http://brew.sh/](http://brew.sh/).
+
+```bash
+gcc --version # you'll need gcc 4.4 or newer. If yours is older:
+```
+
+```bash
+brew tap homebrew/versions
+```
+
+```bash
+brew options gcc48
+```
+
+```bash
+brew install [flags] gcc48
+```
+
+```bash
+mkdir ~/bin
+```
+
+```bash
+cd ~/bin
+```
+
+```bash
+ln -s /usr/local/bin/gcc-4.8 gcc
+```
+
+```bash
+ln -s /usr/local/bin/g++-4.8 g++
+```
+
+```bash
+ln -s /usr/local/bin/gcc-ar-4.8 gcc-ar
+```
+
+```bash
+ln -s /usr/local/bin/gcc-nm-4.8 gcc-nm
+```
+
+```bash
+ln -s /usr/local/bin/gcc-ranlib-4.8 gcc-ranlib
+```bash
+source ~/.bashrc
+```bash
+gcc --version # make sure it's 4.8, as installed and configured in the previous step. if it's not, ~/bin might not be on your path
+```
+
+```bash
+brew install boost qt
+```
+
+Unzip or checkout a version of LibreCAD into a directory.
+```bash
+cd LibreCAD
+./scripts/build-osx.sh
+```
+
+This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
+
+### MacPorts
+
+install MacPorts from [http://www.macports.org/](http://www.macports.org/)
+
+You can install LibreCad using MacPorts by:
+`$ sudo port install librecad`
+
+You can build LibreCAD manually by following steps:
+
+Install QT and a new gcc, which should have a version 4.4 or later.
+
+Install a version of Qt and boost, for example
+`$ sudo port install gcc46 qt4-creator-mac qt4-mac boost`
+
+Select the right compiler, as LibreCAD doesn't build with the default llvm-gcc42,
+`$ sudo port select --set gcc mp-gcc46`
+
+Unzip or checkout a version of LibreCAD into a directory.
+
+```
+cd LibreCAD
+./scripts/build-osx.sh
+```
+
+This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
