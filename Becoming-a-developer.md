@@ -44,6 +44,12 @@ You can get the latest version of Boost by using [Homebrew][2].
 You will need to run `macdeployqt` after building to complete the App.  
 http://doc.qt.io/qt-5/osx-deployment.html
 
+**openSUSE specific**
+
+1. https://wiki.qt.io/Install_Qt_5_on_openSUSE
+2. Use YaST or zypper to get boost (boost-devel).
+3. Use YaST or zypper to get freeglut-devel.
+
 ### Qt
 
 Download an appropriate offline installer from http://www.qt.io/download-open-source/  
