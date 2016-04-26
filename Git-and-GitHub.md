@@ -12,6 +12,7 @@
 
 **General**
 
+- https://githowto.com/
 - https://git-scm.com/downloads/guis
 - https://help.github.com/articles/fork-a-repo/
 - https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository
