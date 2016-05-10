@@ -36,7 +36,7 @@ QTableView
 	selection-background-color: #ccffcc;
 	selection-color: Blue;
 	font-size: 16px;
-	font-family: "Arial"
+	font-family: "Arial";
 }
 
 QMenu 
