@@ -25,10 +25,19 @@ Here is an editor with qss syntax highlighting and a preview area: https://sourc
 
 A style sheet can be as simple as: `QMenu { font-size: 16px; }`
 
-Save this as alpha.qss, and then choose it in "Widget Options":
+Save this as alpha.qss or alpha.txt, and then choose it in "Widget Options":
 
 ```
 /* alpha.qss v.01 a modification of the Fusion style */
+
+/* Layer List */
+QTableView
+{
+	selection-background-color: #ccffcc;
+	selection-color: Blue;
+	font-size: 16px;
+	font-family: "Arial"
+}
 
 QMenu 
 {
@@ -38,20 +47,20 @@ QMenu
 
 QMenu::item 
 {
-    padding: 2px 25px 2px 20px;
-    border: 1px solid transparent; /* reserve space for selection border */
+	padding: 2px 25px 2px 20px;
+	border: 1px solid transparent; /* reserve space for selection border */
 }
 
 QMenu::item:selected 
 {
-    border-color: darkblue;
-    background: rgba(240, 255, 255, 150);
+	border-color: darkblue;
+	background: rgba(240, 255, 255, 150);
 }
 
 QMenu::icon:selected 
 {
-    border-color: darkblue;
-    background: rgba(255, 255, 255, 255);
+	border-color: darkblue;
+	background: rgba(255, 255, 255, 255);
 }
 
 QToolBar 
@@ -63,27 +72,27 @@ QToolBar
 
 QToolButton 
 {
-    background-color: #eeeeee;
-    border-style: outset;
-    border-width: 2px;
-    border-radius: 10px;
-    border-color: beige;
-    font: 12px;
-    padding: 2px;
+	background-color: #eeeeee;
+	border-style: outset;
+	border-width: 2px;
+	border-radius: 2px;
+	border-color: beige;
+	font: 12px;
+	padding: 2px;
 }
 
 QToolButton:checked 
 {
 	border-color: grey;
-    background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
-                                      stop: 0 #dadbde, stop: 1 #f6f7fa);
+	background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+	                                  stop: 0 #dadbde, stop: 1 #f6f7fa);
 }
 
 QToolButton:hover 
 {
 	border-color: grey;
-    background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
-                                      stop: 0 #dadbde, stop: 1 #f6f7fa);
+	background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+	                                  stop: 0 #dadbde, stop: 1 #f6f7fa);
 }
 
 QStatusBar { background-color: azure;}
