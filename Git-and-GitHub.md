@@ -12,6 +12,21 @@
 
 **General**
 
+1. fork using the button at the top right of this page
+2. clone your new fork in the folder of your choice (e.g. repositories) using a terminal:  
+`cd your_repositories`  
+`git clone https://github.com/your_github_username/LibreCAD.git`
+3. create a new branch to work in: `git checkout your_branch`
+4. make changes and create a commit with something like https://git-cola.github.io/
+5. push your commit to the repository `cd path_to_repository` && `git push`
+6. [submit a pull request](https://help.github.com/articles/using-pull-requests/)
+
+Keep your master branch synced!
+- https://help.github.com/articles/configuring-a-remote-for-a-fork/  
+- https://help.github.com/articles/syncing-a-fork/
+
+Additional information:
+
 - https://githowto.com/
 - https://git-scm.com/downloads/guis
 - https://help.github.com/articles/fork-a-repo/
