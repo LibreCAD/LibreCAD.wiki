@@ -16,10 +16,11 @@
 2. clone your new fork in the folder of your choice (e.g. repositories) using a terminal:  
 `cd your_repositories`  
 `git clone https://github.com/your_github_username/LibreCAD.git`
-3. create a new branch to work in: `git checkout your_branch`
-4. make changes and create a commit with something like https://git-cola.github.io/
-5. push your commit to the repository `cd path_to_repository` && `git push`
-6. [submit a pull request](https://help.github.com/articles/using-pull-requests/)
+3. create a new branch to work in: `git checkout -b your_branch`
+4. set your email the same as on github https://help.github.com/articles/setting-your-email-in-git/
+5. make changes and create a commit with something like https://git-cola.github.io/
+6. push your commit to the repository `cd path_to_repository` && `git push`
+7. [submit a pull request](https://help.github.com/articles/using-pull-requests/)
 
 Keep your master branch synced!
 - https://help.github.com/articles/configuring-a-remote-for-a-fork/  
