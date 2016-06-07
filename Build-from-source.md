@@ -10,11 +10,12 @@ https://github.com/LibreCAD/LibreCAD/wiki/Becoming-a-developer
 **Table of Contents**
 
 1. [Debian, Ubuntu and other derivatives](#debian-ubuntu-and-other-derivatives)
-2. [Red Hat and similar distributions](#red-hat-and-similar-distributions)
-3. [FreeBSD](#freebsd)
-4. [Windows](#windows)
-5. [Generic Unix](#generic-unix)
-6. [OS X](#os-x)
+2. [openSUSE](#opensuse)
+3. [Red Hat and similar distributions](#red-hat-and-similar-distributions)
+4. [FreeBSD](#freebsd)
+5. [Windows](#windows)
+6. [Generic Unix](#generic-unix)
+7. [OS X](#os-x)
 
 ## Debian, Ubuntu and other derivatives
 
@@ -37,6 +38,31 @@ make
 ```
 
 as described in section [Generic Unix Users](#generic-unix-users).
+
+## openSUSE
+
+- `zypper in boost-devel freeglut-devel gcc make`
+- `zypper in libqt5-qtbase-devel libqt5-qtbase-common-devel`
+- `zypper in libQt5Core5 libQt5Gui5 libQt5PrintSupport5 libQt5Svg5 libQt5Widgets5`
+- `zypper in libQt5Core-devel libQt5Gui-devel libQt5PrintSupport-devel libqt5-qtsvg-devel libQt5Widgets-devel`
+
+```
+cd path_to_local_repository
+qmake-qt5 -r
+make
+```
+
+If you want to use Qt Creator:
+- `zypper in libqt5-creator`
+- open librecad.pro 
+- accept the default configuration
+- go to the 'Projects' side tab
+- choose the 'release' or 'debug' configuration, and uncheck 'Shadow build'
+- optional: add -j or -j3 to the make arguments to improve build speed
+- make sure the 'run configuration' is on src (as opposed to ttf2lff)
+- Build -> Run (or the big green triangle at the bottom left) 
+
+You can look at the official openSUSE [librecad.spec file](https://build.opensuse.org/package/view_file/openSUSE:Factory/librecad/librecad.spec?expand=1) for more information.
 
 ## Red Hat and similar distributions
 
