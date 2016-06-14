@@ -36,3 +36,4 @@ Additional information:
 - https://help.github.com/articles/syncing-a-fork/
 - https://help.github.com/articles/using-pull-requests/
 - http://stackoverflow.com/tags/git/info
+- https://git-scm.com/book/en/v1/Git-Tools-Stashing
