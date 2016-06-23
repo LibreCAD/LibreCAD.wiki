@@ -19,7 +19,7 @@
 3. create a new branch to work in: `git checkout -b your_branch`
 4. set your email the same as on github https://help.github.com/articles/setting-your-email-in-git/
 5. make changes and create a commit with something like https://git-cola.github.io/
-6. push your commit to the repository `cd path_to_repository` && `git push`
+6. push your commit to the repository `cd path_to_clone` && `git push`
 7. [submit a pull request](https://help.github.com/articles/using-pull-requests/)
 
 Keep your master branch synced!
