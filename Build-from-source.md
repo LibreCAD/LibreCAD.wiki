@@ -1,11 +1,27 @@
 Both wikis need updating; therefore, it is recommended that you also check:  
 http://wiki.librecad.org/index.php/Build_from_source
 
-For information about getting the source code, github and git read:  
-https://github.com/LibreCAD/LibreCAD/wiki/Git-and-GitHub
-
 If you want to become a developer you will also want to read:  
 https://github.com/LibreCAD/LibreCAD/wiki/Becoming-a-developer
+
+**Clone the repository**
+
+If you will be making changes to the code:  
+https://github.com/LibreCAD/LibreCAD/wiki/Git-and-GitHub
+
+If you will not be making changes to the code:
+
+1. create a folder for repositories
+2. open a terminal
+3. `cd repositories_folder`
+4. `git clone https://github.com/LibreCAD/LibreCAD.git`
+
+When you want to update:
+
+1. open a terminal
+2. `cd repositories_folder`
+3. `git pull -r`
+
 
 **Table of Contents**
 
