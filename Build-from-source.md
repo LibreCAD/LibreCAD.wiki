@@ -19,7 +19,7 @@ If you will not be making changes to the code:
 When you want to update:
 
 1. open a terminal
-2. `cd repositories_folder`
+2. `cd cloned_repository_folder`
 3. `git pull -r`
 
 
