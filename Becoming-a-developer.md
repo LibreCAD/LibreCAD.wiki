@@ -1,7 +1,4 @@
-LibreCAD is written in C++11 and is mostly using  
-the Qt 4 framework with a bit of Qt 5.  
-Hopefully we will be dropping Qt 4 by the end of the year (2016);  
-so that we can take advantage of Qt 5 features and C++14.  
+LibreCAD is written in C++11 and now requires at least Qt 5.2.1.
 
 ### Git... the source
 
