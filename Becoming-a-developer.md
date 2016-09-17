@@ -93,6 +93,11 @@ http://doc.qt.io/qtcreator/creator-coding-navigating.html
 
 Doxygen: http://wiki.librecad.org/lc2doc/main.html
 
+### Automatic code quality checking
+
+We have a clang static analyzer build running during travis checks. See the below link for annotated hints of possible memory leaks and other bugs:
+http://librecad.github.io/static-analyzer-reports/
+
 ### Check for updates
 
 - https://github.com/orgs/LibreCAD/dashboard
