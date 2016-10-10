@@ -37,3 +37,4 @@ Additional information:
 - https://help.github.com/articles/using-pull-requests/
 - http://stackoverflow.com/tags/git/info
 - https://git-scm.com/book/en/v1/Git-Tools-Stashing
+- https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf
