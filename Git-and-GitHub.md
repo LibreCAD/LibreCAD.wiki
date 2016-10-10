@@ -38,3 +38,4 @@ Additional information:
 - http://stackoverflow.com/tags/git/info
 - https://git-scm.com/book/en/v1/Git-Tools-Stashing
 - https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf
+- https://services.github.com/classnotes/
