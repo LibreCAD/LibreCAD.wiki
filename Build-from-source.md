@@ -228,7 +228,17 @@ brew install boost qt5
 Unzip or checkout a version of LibreCAD into a directory.
 ```bash
 cd LibreCAD
+```
+
+Run the following command: 
+```
 ./scripts/build-osx.sh
+```
+
+If the ./qmake directory cannot be found, run this command first: 
+
+```
+brew link qt5 --force
 ```
 
 This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
@@ -255,6 +265,7 @@ Unzip or checkout a version of LibreCAD into a directory.
 ```
 cd LibreCAD
 ./scripts/build-osx.sh
+
 ```
 
 This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
