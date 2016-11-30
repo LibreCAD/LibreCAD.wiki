@@ -222,7 +222,7 @@ gcc --version # make sure it's 4.8, as installed and configured in the previous 
 ```
 
 ```bash
-brew install boost qt
+brew install boost qt5
 ```
 
 Unzip or checkout a version of LibreCAD into a directory.
