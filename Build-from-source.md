@@ -245,7 +245,7 @@ You can build LibreCAD manually by following steps:
 Install QT and a new gcc, which should have a version 4.4 or later.
 
 Install a version of Qt and boost, for example
-`$ sudo port install gcc46 qt4-creator-mac qt4-mac boost`
+`$ sudo port install gcc46 qt5-creator qt5 boost`
 
 Select the right compiler, as LibreCAD doesn't build with the default llvm-gcc42,
 `$ sudo port select --set gcc mp-gcc46`
