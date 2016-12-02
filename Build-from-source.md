@@ -250,9 +250,7 @@ ln -s /usr/local/bin/gcc-nm-4.8 gcc-nm
 
 ```bash
 ln -s /usr/local/bin/gcc-ranlib-4.8 gcc-ranlib
-```bash
 source ~/.bashrc
-```bash
 gcc --version # make sure it's 4.8, as installed and configured in the previous step. if it's not, ~/bin might not be on your path
 ```
 
