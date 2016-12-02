@@ -167,9 +167,44 @@ make
 
 The executable is generated at __unix/librecad__
 
-## OS X
+## macOS
 
-### Homebrew
+### Homebrew (with LLVM)
+
+Install the latest versions of `boost` and `qt5` from Homebrew.
+
+```
+brew install boost qt5
+```
+
+Clone the LibreCAD repository and change to its directory.
+
+```
+git clone https://github.com/LibreCAD/LibreCAD
+cd LibreCAD
+```
+
+Run `qmake`. Note that during the installation step above (`brew install qt5`), the binaries have not been linked to `/usr/local`, so in order to use `qmake`, you can either
+
+* use the full path (e.g. `/usr/local/Cellar/qt5/5.7.0/bin/qmake`), or
+* run `brew link qt5 --force`, which will allow you to simply write `qmake` at the prompt.
+
+```
+qmake librecad.pro -r -spec macx-clang
+```
+
+Now you are ready to build the application.
+
+```
+make -j4
+```
+
+If the previous step did not result in any errors, you should now have an application named `LibreCAD.app` in your build directory. You can run it by typing either
+
+* `open LibreCAD.app`, or
+* `LibreCAD.app/Contents/MacOS/LibreCAD`.
+
+### Homebrew (with GCC)
 
 Install Homebrew from [http://brew.sh/](http://brew.sh/).
 
@@ -242,6 +277,7 @@ brew link qt5 --force
 ```
 
 This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
+
 
 ### MacPorts
 
