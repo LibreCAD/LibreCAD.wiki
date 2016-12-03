@@ -31,7 +31,7 @@ When you want to update:
 4. [FreeBSD](#freebsd)
 5. [Windows](#windows)
 6. [Generic Unix](#generic-unix)
-7. [OS X](#os-x)
+7. [macOS](#macos)
 
 ## Debian, Ubuntu and other derivatives
 
@@ -173,13 +173,13 @@ The executable is generated at __unix/librecad__
 
 Install the latest versions of `boost` and `qt5` from Homebrew.
 
-```
+```bash
 brew install boost qt5
 ```
 
 Clone the LibreCAD repository and change to its directory.
 
-```
+```bash
 git clone https://github.com/LibreCAD/LibreCAD
 cd LibreCAD
 ```
@@ -189,13 +189,13 @@ Run `qmake`. Note that during the installation step above (`brew install qt5`), 
 * use the full path (e.g. `/usr/local/Cellar/qt5/5.7.0/bin/qmake`), or
 * run `brew link qt5 --force`, which will allow you to simply write `qmake` at the prompt.
 
-```
+```bash
 qmake librecad.pro -r -spec macx-clang
 ```
 
 Now you are ready to build the application.
 
-```
+```bash
 make -j4
 ```
 
