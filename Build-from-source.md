@@ -137,7 +137,7 @@ Building steps are also given at our wiki page:
 A sample build batch file is included as scripts/build-windows.bat. If successful, this building script generates a Windows installer file using NSIS(http://nsis.sourceforge.net/Main_Page). 
 
 - Download the [MinGW version][1] of Qt from http://www.qt.io/download-open-source/
-[1]:http://download.qt.io/official_releases/qt/5.6/5.6.0/qt-opensource-windows-x86-mingw492-5.6.0.exe
+[1]:http://download.qt.io/official_releases/qt/5.8/5.8.0/qt-opensource-windows-x86-mingw530-5.8.0.exe.mirrorlist
 
 - Download boost, from https://sourceforge.net/projects/boost/files/boost/
 - unzip into C:\boost\, for example C:\boost\1_60_0 (in this directory you will find boost root directory, INSTALL, index, Jamroot etc.. etc).
