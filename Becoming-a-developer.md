@@ -20,7 +20,7 @@ BOOST_LIBDIR = C:/boost/boost_1_60_0/
 On OS X you also need to download [XCode][1] to build with Qt Creator / Clang.  
 After installing you need to accept the license by opening the OS X terminal and inputing:
 
-[1]:https://developer.apple.com/xcode/download/
+[1]: https://developer.apple.com/xcode/download/
 
 ```
 $ sudo xcode-select -switch /Applications/Xcode-beta.app/Contents/Developer
@@ -30,7 +30,8 @@ $ sudo xcodebuild -license
 Remove `-beta` if you are not using a beta version.
 
 You can get the latest version of Boost by using [Homebrew][2].
-[2]:http://brew.sh/
+
+[2]: http://brew.sh/
 
 `brew install boost`
 
