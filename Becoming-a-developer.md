@@ -63,6 +63,7 @@ Qt Assistant also comes with the package and is documentation in the form of a p
 - http://doc.qt.io/qt-5/layout.html
 - http://doc.qt.io/qt-5/internationalization.html
 - http://doc.qt.io/qt-5/qtdesigner-manual.html
+- [educational plugin example](http://doc.qt.io/qt-5/qtwidgets-tools-echoplugin-example.html)
 
 **Essential classes**
 
