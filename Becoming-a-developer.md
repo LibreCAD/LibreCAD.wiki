@@ -56,24 +56,24 @@ Qt Assistant also comes with the package and is documentation in the form of a p
 
 **Essential concepts**
 
-- http://doc.qt.io/qt-4.8/qmake-manual.html
-- http://doc.qt.io/qt-4.8/resources.html
-- http://doc.qt.io/qt-4.8/objecttrees.html
-- http://doc.qt.io/qt-4.8/signalsandslots.html
-- http://doc.qt.io/qt-4.8/widgets-and-layouts.html
-- http://doc.qt.io/qt-4.8/internationalization.html
+- http://doc.qt.io/qt-5/qmake-manual.html
+- http://doc.qt.io/qt-5/resources.html
+- http://doc.qt.io/qt-5/objecttrees.html
+- http://doc.qt.io/qt-5/signalsandslots.html
+- http://doc.qt.io/qt-5/layout.html
+- http://doc.qt.io/qt-5/internationalization.html
 - http://doc.qt.io/qt-5/qtdesigner-manual.html
 
 **Essential classes**
 
-- http://doc.qt.io/qt-4.8/qapplication.html
-- http://doc.qt.io/qt-4.8/qmainwindow.html
-- http://doc.qt.io/qt-4.8/qmdiarea.html
-- http://doc.qt.io/qt-4.8/qsettings.html
-- http://doc.qt.io/qt-4.8/qaction.html
-- http://doc.qt.io/qt-4.8/qobject.html
-- http://doc.qt.io/qt-4.8/qwidget.html
-- http://doc.qt.io/qt-4.8/qpainter.html
+- http://doc.qt.io/qt-5/qapplication.html
+- http://doc.qt.io/qt-5/qmainwindow.html
+- http://doc.qt.io/qt-5/qmdiarea.html
+- http://doc.qt.io/qt-5/qsettings.html
+- http://doc.qt.io/qt-5/qaction.html
+- http://doc.qt.io/qt-5/qobject.html
+- http://doc.qt.io/qt-5/qwidget.html
+- http://doc.qt.io/qt-5/qpainter.html
 
 ### Code navigation
 
