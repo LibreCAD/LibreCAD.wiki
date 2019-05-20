@@ -146,9 +146,9 @@ Start Qt Creator and load LibreCAD.pro, from the build menu select "Build All".
 
 ### Visual Studio 2013+
 
-* Follow all of the instructions for "building LibreCAD 2.0 on Windows":https://wiki.librecad.org/index.php?title=Build_from_source#Building_LibreCAD_2.0_on_Windows. The steps for "Building LibreCAD in Qt-Creator" may be omitted.
-* Install the appropriate "Qt Visual Studio Tools":https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools-19123 plugin for your version of Visual Studio. 
-* "RTFM":https://doc.qt.io/qtvstools/qtvstools-managing-projects.html. Set it up. 
+* Follow all of the instructions for [building LibreCAD 2.0 on Windows](https://wiki.librecad.org/index.php?title=Build_from_source#Building_LibreCAD_2.0_on_Windows). The steps for "Building LibreCAD in Qt-Creator" may be omitted.
+* Install the appropriate [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools-19123) plugin for your version of Visual Studio. 
+* [RTFM](https://doc.qt.io/qtvstools/qtvstools-managing-projects.html). Set it up. 
 * Qt VS Tools > Open Qt Project File > librecad.pro 
 * Build
 
