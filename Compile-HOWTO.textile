@@ -21,68 +21,7 @@ On debian like systems (including Ubuntu and and ubuntu based), you may install 
 
 *---- Windows Users ----*<br>
 
-Download a copy of QT SDk from http://qt.nokia.com/downloads/<br>
+Building in Qt:  follow the instructions in the "User's Manual":https://wiki.librecad.org/index.php?title=Build_from_source#Building_LibreCAD_in_Qt-Creator
 
-After installation, start qtCreator and load LibreCAD.pro,<br>
-from the the build menu select 'Build All'<br>
-
-*---- Users of MS Visual Studio and/or Qt 4.3/4.4 ----*<br>
-
-(tin-pot 2011-12-29)
-While LibreCAD "officially" needs Qt 4.5 and QtCreator/gcc to build, it can be tweaked to be build with
-
-# Visual Studio (as early as .NET 2003) and
-# Qt 4.3 or 4.4 (I'm currently using 4.3.1)
-
-A repository containing the necessary changes is at "github":https://github.com/tin-pot/LibreCAD
-
-*Using Qt with Visual Studio*
-
-It is possible to use "Visual Studio with Qt 4.5 (opensource)":http://www.ffuts.org/blog/compile-qt-45-for-visual-studio-using-your-multi-core-processor/ (Just follow the instructions from that blog over there or in the INSTALL file packed into _qt-win-opensource-src-4.5.3.zip_ .)
-
-If for whatever reason you want to use the older (smaller!) Qt 4.3.1 ( _qt-win-opensource-src-4.3.1.zip_ ), it is still available "from Nokia via ftp":ftp://ftp.qt.nokia.com/qt/source/
-
-It can be adapted to Visual Studio with the _acs-4.3.x-patch3.zip_ patch file from the SourceForge "QtWin":http://sourceforge.net/projects/qtwin/files/Advanced%20compiler%20support/for%204.3.x/ project.
-
-Details are described in Volker Wiendls paper "Qt 4.x unter Windows und Visual Studio .NET 2003" ("PDF, in german":http://www.cs.uni-paderborn.de/fileadmin/Informatik/AG-Domik/teaching/lectures/ws0607_advanced_topics/downloads/qt2003.pdf); here is what to do in short:
-
-# Unpack Qt in a directory, eg _C:\Qt-4.3.1\_
-# Unpack _acs-4.3.x-patch3.zip_ into this same directory.
-# This should give you, among other files, a batch file _C:\Qt-4.3.1\installpatch43.bat_ (in the same directory as Qt's _C:\Qt-4.3.1\changes-4.3.1.txt_ ).
-# Execute this batch file.
-# After that, open a command shell set up for Visual Studio compilation (the _Visual Studio .NET 2003 Command Prompt_ from the Start Menu).
-# Change to the _C:\Qt-4.3.1\_ directory and execute _qtconfigure msvc.net_
-# Reply "yes" to the question if you accept the open source license.
-# Qt should now build.
-
-*Setting up Visual Studio project files*
-
-The repository includes _*.vcproj_ and _*.sln_ files, so this is not strictly necessary. However, the _*.vcproj_ files can be (re-)created using
-<pre><code>qmake -recursive -tp vc LibreCAD.pro</code></pre>
-
-*Summary of modifications in LibreCAD*
-
-* *Emulate some C99 functions:* LibreCAD uses _remainder()_ and friends form _&lt;math.h&gt;,_ which MSVC does not have and possibly "never will":http://connect.microsoft.com/VisualStudio/feedback/details/375930/tr1-support-was-c99-support. Two files
-<pre><code>emu_c99.h
-emu_c99.cpp</code></pre>
-are added to provide replacements using inline assembler code for the x87 FPU, and a macro _EMU_C99_ is defined in the customization Qt project file
-<pre><code>custom.pro</code></pre> to include these where needed. This project file also adds the source files mentioned here.
-
-* *Work around missing Qt 4.4 and 4.5 features:* LibreCAD uses some stuff of Qt which was first introduced in versions 4.4 rsp 4.5. Most of this is benign and can trivially be emulated, eg _QList&lt;T&gt;::removeOne(..);_ some can (hopefully) be simply omitted, eg _QMdiArea::setViewMode(..)._ This workaround code is in another four files
-<pre><code>emu_qt44.h
-emu_qt44.cpp
-emu_qt45.h
-emu_qt45.cpp</code></pre>
-
-* *Use Qt 4.3 help system:* Version 4.4 of Qt introduced a comprehensive help system (_QHelpEngine_ and others) and deprecated _QAssistantClient._ Code ressurected from older LibreCAD/QCad versions which is planted into _qc_applicatonwindow.cpp_ allows to use this older help technique.
-
-All changes can be found by searching for the symbols
-<pre><code>EMU_C99
-QT_VERSION 0x040400
-QT_VERSION 0x040500
-_MSC_VER</code></pre>
-
-The LibreCAD source code was cloned from the current "LibreCAD Git repository":https://github.com/LibreCAD/LibreCAD git (around 2011-12-29T14:40+0100) and I'll try to keep it up to date (For MSVC, probably not for Qt 4.3).
-
-Of course, all modifications should automatically be ignored by means of preprocessor magic when building without _EMU_C99_ , and the same source builds with with Qt 4.5.
+*---- Building in Visual Studio  ----*<br>
 
