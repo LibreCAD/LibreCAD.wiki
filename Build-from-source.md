@@ -144,6 +144,16 @@ A sample build batch file is included as scripts/build-windows.bat. If successfu
 
 Start Qt Creator and load LibreCAD.pro, from the build menu select "Build All".
 
+### Visual Studio 2013+
+
+* Follow all of the instructions for "building LibreCAD 2.0 on Windows":https://wiki.librecad.org/index.php?title=Build_from_source#Building_LibreCAD_2.0_on_Windows. The steps for "Building LibreCAD in Qt-Creator" may be omitted.
+* Install the appropriate "Qt Visual Studio Tools":https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools-19123 plugin for your version of Visual Studio. 
+* "RTFM":https://doc.qt.io/qtvstools/qtvstools-managing-projects.html. Set it up. 
+* Qt VS Tools > Open Qt Project File > librecad.pro 
+* Build
+
+Any future changes needed for the Visual Studio project files, should instead be made in the Qt .pro project files.  If you are planning to contribute, please do not check any of the Visual Studio project files in.  They will contain the personalized settings from your "custom.pro".
+
 ### Windows Building from Command Line
 __scritps/build-windows.bat__ batch file for automatic building is supplied. Read [Building Windows by command line](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source#Building_Windows_by_command_line) for more details.
 
