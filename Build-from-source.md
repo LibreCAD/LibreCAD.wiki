@@ -134,10 +134,9 @@ Building steps are also given at our wiki page:
 
 [LibreCAD Installation from Source](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source)
 
-A sample build batch file is included as scripts/build-windows.bat. If successful, this building script generates a Windows installer file using NSIS(http://nsis.sourceforge.net/Main_Page). 
+A sample build batch file is included as scripts/build-windows.bat. If successful, this building script generates a Windows installer file using [NSIS](http://nsis.sourceforge.net/Main_Page). 
 
-- Download the [MinGW version][1] of Qt from http://www.qt.io/download-open-source/
-[1]:http://download.qt.io/official_releases/qt/5.8/5.8.0/qt-opensource-windows-x86-mingw530-5.8.0.exe.mirrorlist
+- Download the [MinGW version](http://download.qt.io/official_releases/qt/5.8/5.8.0/qt-opensource-windows-x86-mingw530-5.8.0.exe.mirrorlist) of Qt from http://www.qt.io/download-open-source/
 
 - Download boost, from https://sourceforge.net/projects/boost/files/boost/
 - unzip into C:\boost\, for example C:\boost\1_60_0 (in this directory you will find boost root directory, INSTALL, index, Jamroot etc.. etc).
@@ -155,7 +154,7 @@ Start Qt Creator and load LibreCAD.pro, from the build menu select "Build All".
 Any future changes needed for the Visual Studio project files, should instead be made in the Qt .pro project files.  If you are planning to contribute, please do not check any of the Visual Studio project files in.  They will contain the personalized settings from your "custom.pro".
 
 ### Windows Building from Command Line
-__scritps/build-windows.bat__ batch file for automatic building is supplied. Read [Building Windows by command line](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source#Building_Windows_by_command_line) for more details.
+__scripts/build-windows.bat__ batch file for automatic building is supplied. Read [Building Windows by command line](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source#Building_Windows_by_command_line) for more details.
 
 ## Generic Unix
 
