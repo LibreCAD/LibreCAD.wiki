@@ -41,7 +41,7 @@ Make sure you have the Qt development packages installed. To install Qt version 
 ```bash
 $ sudo apt-get install g++ gcc make git-core qtbase5-dev libqt5svg5-dev\
  qttools5-dev qtchooser qttools5-dev-tools libmuparser-dev librsvg2-bin\
- libboost-dev libfreetype6-dev libicu-dev pkg-config
+ libboost-dev libfreetype6-dev libicu-dev pkg-config qt5-default
 ```
 
 You also have to either install the qt5-default package (```apt-get install qt5-default```) or use qtchooser prior to running qmake (e.g., ```qtchooser -qt5```).
