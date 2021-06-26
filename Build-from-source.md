@@ -53,7 +53,7 @@ qmake -r
 make
 ```
 
-as described in section [Generic Unix Users](#generic-unix-users).
+as described in section [Generic Unix Users](#generic-unix).
 
 ## openSUSE
 
