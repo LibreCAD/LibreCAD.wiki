@@ -13,10 +13,11 @@ See the GNU General Public License for more details.
 
 The official release page is <https://github.com/LibreCAD/LibreCAD/releases>
 
-We also use SourceForge for Windows installers and OS X apps.
+We also use SourceForge for Windows installers, OS X apps and Linux AppImage.
 
 -   [OSX](https://sourceforge.net/projects/librecad/files/OSX/)
 -   [Windows](https://sourceforge.net/projects/librecad/files/Windows/)
+-   [Linux](https://sourceforge.net/projects/librecad/files/Linux/)
 
 Most linux based operating systems have packages:
 
