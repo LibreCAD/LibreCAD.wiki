@@ -178,6 +178,7 @@ _Shapefile Index fonts_ (`*.shx`) are vector fonts used by default in AutoCAD DX
 - SHX to Hershey aka `shx2jhf`: https://github.com/tatarize/shxparser
 - SHX fonts examples:
   - https://blog.draftsperson.net/iso3098b-shx-font-for-autocad/
+  - https://github.com/IzharAzati/ShxFonts
   - http://www.cad.dp.ua/progs/program1.php
 - Discussions:
   - https://forum.librecad.org/Another-Font-Conversion-Experiment-tp5723057.html
