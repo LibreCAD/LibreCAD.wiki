@@ -1,8 +1,23 @@
 # LibreCAD Font File explanation.
 
-The header of file is self-documented
+The header of file is self-documented. Any line
+started with `#` is a comment line. Font name is
+but is recommended, but ignored by LibreCAD (font
+file name used in font choosing dialogs instead).
 
-Any line started with `#` is a comment line.
+```
+# Format:            LibreCAD Font 1
+# Creator:           LibreCAD
+# Version:           {librecad_version}
+# Name:              {font_name}
+# Encoding:          UTF-8
+# LetterSpacing:     3
+# WordSpacing:       6.75
+# LineSpacingFactor: 1
+# Created:           
+# Last modified:     {YYYY-MM-DD}
+# License:           {license_name}
+```
 
 Below is an explanation of a glyph definition:
 
@@ -36,7 +51,7 @@ C0041
 
 - Line 2 — copy defined char 0041 "A" as a nested block
 
-## Notes about arc bulge
+## Arc Bulge
 
 The bulge is the tangent of 1/4 of the arc angle.
 If bulge is positive the arc included angle is counter-clockwise.
