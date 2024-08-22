@@ -113,14 +113,16 @@ DXF files could use various formats, see: https://ezdxf.mozman.at/docs/tools/fon
 
 _QCAD fonts_ (`*.cxf`) are single line based vector fonts, used QCAD (https://qcad.org).
 
-LibreCAD supports QCAD fonts, and able to open and save CXF files.
+- CXF fonts examples: https://github.com/qcad/qcad/tree/master/fonts
+
+NOTE: LibreCAD supports QCAD fonts by default, and is able to open and save CXF files.
 
 ### Hershey fonts
 
 _Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD already includes some of Hersheys fonts converted to LFF.
 
 - Specification: https://coolbutuseless.github.io/package/hershey/articles/hershey-font-format.html
-- Fonts examples:
+- JHF fonts examples:
   - https://emergent.unpythonic.net/software/hershey
   - https://github.com/kamalmostafa/hershey-fonts
 - **JHF to LFF** aka `jhf2lff` (CLI utility): https://github.com/Rallaz/LibreCAD/blob/master/tools/ttf2lff/lfftransform.cpp
@@ -134,7 +136,7 @@ _Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD already in
 _FontoBene fonts_ (`*.bene`) are single line based fonts, used in *LibrePCB* (https://librepcb.org). Font format is derived from LFF font specification.
 
 - Specification: https://github.com/fontobene/fontobene
-- Fonts examples: https://github.com/fontobene/fontobene-fonts/
+- BENE fonts examples: https://github.com/fontobene/fontobene-fonts/
 - **LFF to BENE** aka `lff2bene` (Python script): https://github.com/fontobene/fontobene-converters/blob/master/lff/convert.py
 
 ### TrueType fonts
@@ -150,6 +152,7 @@ _TrueType fonts_ (`*.ttf`) are filled path based vector fonts.
 _Shapefile Index fonts_ (`*.shx`) are vector fonts used by default in AutoCAD DXF.
 
 - **SHX to LFF** aka `shx2lff`: https://github.com/Kharabadze/SHX_font_converter (outdated [mirror on SF.net](https://sourceforge.net/p/shx-font-converter/code/ci/master/tree/))
+- SHX fonts examples: http://www.cad.dp.ua/progs/program1.php
 - Discussions:
   - https://forum.librecad.org/Another-Font-Conversion-Experiment-tp5723057.html
   - https://forum.librecad.org/SHX-to-LFF-td5723053.html
