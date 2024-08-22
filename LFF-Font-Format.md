@@ -17,7 +17,7 @@ started with `#` is a comment line.
 # License:           {license_name}
 ```
 
-Font name is but is recommended, but ignored by
+Font `Name` value is recommended, but ignored by
 LibreCAD (font file name used in font choosing
 dialogs instead).
 
