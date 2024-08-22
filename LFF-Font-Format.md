@@ -1,9 +1,7 @@
 # LibreCAD Font File explanation.
 
 The header of file is self-documented. Any line
-started with `#` is a comment line. Font name is
-but is recommended, but ignored by LibreCAD (font
-file name used in font choosing dialogs instead).
+started with `#` is a comment line.
 
 ```
 # Format:            LibreCAD Font 1
@@ -18,6 +16,10 @@ file name used in font choosing dialogs instead).
 # Last modified:     {YYYY-MM-DD}
 # License:           {license_name}
 ```
+
+Font name is but is recommended, but ignored by
+LibreCAD (font file name used in font choosing
+dialogs instead).
 
 Below is an explanation of a glyph definition:
 
