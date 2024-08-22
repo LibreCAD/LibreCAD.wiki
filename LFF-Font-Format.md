@@ -91,10 +91,12 @@ else
 Calculate center of circle of arc:
 
 - Point `middle = (PrevPoint + LastPoint) /2`
-- `z` - distance from Middle to Center
+
+Distance from `middle` to Center is `z`:
+
 - `z = sqrt(sqr(R)-sqr(d)); //d = D/2`
 
-Center is in distance `z` from `middle` in direction perpendicular to line between `startPoint` and `endPoint`
+Center is distance `z` from `middle` in direction perpendicular to line between `startPoint` and `endPoint`
 
 ```
 center.X = middle.X - (endPoint.y-startPoint.y)/d*z;
