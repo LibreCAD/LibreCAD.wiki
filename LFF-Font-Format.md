@@ -115,11 +115,13 @@ LibreCAD supports QCAD fonts, and able to open and save CXF files.
 
 ### Hershey fonts
 
-_Herhey fonts_ (`*.jhf`) are single line based vector fonts.
+_Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD already includes some of Hersheys fonts converted to LFF.
 
-- Specification: 
+- Specification: https://coolbutuseless.github.io/package/hershey/articles/hershey-font-format.html
 - Fonts examples:
-- **JHF to LFF** (CLI utility): https://github.com/Rallaz/LibreCAD/blob/master/tools/ttf2lff/lfftransform.cpp
+  - https://emergent.unpythonic.net/software/hershey
+  - https://github.com/kamalmostafa/hershey-fonts
+- **JHF to LFF** aka `jhf2lff` (CLI utility): https://github.com/Rallaz/LibreCAD/blob/master/tools/ttf2lff/lfftransform.cpp
   - JHF to LFF (Python script): [jhftool.txt](https://github.com/user-attachments/files/16647025/jhftool.txt) (specially for [Mingti-basic.hf.txt](https://github.com/LingDong-/chinese-hershey-font/blob/master/dist/hershey/Mingti-basic.hf.txt), CJK URO and Ext-A font)
 - Discussions:
   - https://forum.librecad.org/LibreCAD-lff-fonts-continued-tp4807481p4834550.html
@@ -131,13 +133,13 @@ _FontoBene fonts_ (`*.bene`) are single line based fonts, used in *LibrePCB* (ht
 
 - Specification: https://github.com/fontobene/fontobene
 - Fonts examples: https://github.com/fontobene/fontobene-fonts/
-- **LFF to BENE** (Python script): https://github.com/fontobene/fontobene-converters/blob/master/lff/convert.py
+- **LFF to BENE** aka `lff2bene` (Python script): https://github.com/fontobene/fontobene-converters/blob/master/lff/convert.py
 
 ### TrueType fonts
 
 _TrueType fonts_ (`*.ttf`) are a filled path based vector fonts.
 
-- TTF to LFF (online): https://librecad.org/ttf2lff
+- **TTF to LFF** aka `ttf2lff` (online): https://librecad.org/ttf2lff
 - `ttf2lff` (offline CLI utility): https://github.com/LibreCAD/LibreCAD/tree/master/tools/ttf2lff
   - `ttf2lff` (binary for Windows/Wine): https://sourceforge.net/projects/librecad/files/Windows/ttf2lff/
 
@@ -145,7 +147,7 @@ _TrueType fonts_ (`*.ttf`) are a filled path based vector fonts.
 
 _Shapefile Index fonts_ (`*.shx`) are a fonts file used by default in AutoCAD DXF.
 
-- SHX to LFF: https://github.com/Kharabadze/SHX_font_converter (outdated [mirror on SF.net](https://sourceforge.net/p/shx-font-converter/code/ci/master/tree/))
+- **SHX to LFF** aka `shx2lff`: https://github.com/Kharabadze/SHX_font_converter (outdated [mirror on SF.net](https://sourceforge.net/p/shx-font-converter/code/ci/master/tree/))
 - Discussions:
   - https://forum.librecad.org/Another-Font-Conversion-Experiment-tp5723057.html
   - https://forum.librecad.org/SHX-to-LFF-td5723053.html
