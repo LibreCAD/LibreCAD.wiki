@@ -21,7 +21,8 @@ Font `Name` value is recommended, but ignored by
 LibreCAD (font file name used in font choosing
 dialogs instead).
 
-Below is an explanation of a glyph definition:
+Below header, separated with emppty line, is an explanation of a glyph
+definition, and every glyph is separated with empty line.
 
 ```
 [0041] A
