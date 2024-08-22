@@ -129,7 +129,7 @@ DXF files could use various formats, see: https://ezdxf.mozman.at/docs/tools/fon
 
 ### QCAD fonts
 
-_QCAD fonts_ (`*.cxf`) are single line based vector fonts, used QCAD (https://qcad.org).
+_QCAD fonts_ (`*.cxf`) are single line based vector fonts, used in QCAD (https://qcad.org).
 
 - CXF fonts examples: https://github.com/qcad/qcad/tree/master/fonts
 
