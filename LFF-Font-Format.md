@@ -163,6 +163,7 @@ _FontoBene fonts_ (`*.bene`) are single line based fonts, used in *LibrePCB* (ht
 _TrueType fonts_ (`*.ttf`) are filled path based vector fonts.
 
 - **TTF to LFF** aka `ttf2lff` (online): https://librecad.org/ttf2lff
+- TTF fonts examples: https://github.com/hikikomori82/osifont
 - `ttf2lff` (offline CLI utility): https://github.com/LibreCAD/LibreCAD/tree/master/tools/ttf2lff
   - `ttf2lff` (binary for Windows/Wine): https://sourceforge.net/projects/librecad/files/Windows/ttf2lff/
 
