@@ -49,14 +49,14 @@ RS_Entity* RS_Polyline::createVertex(const RS_Vector& v, double bulge, bool prep
 
 The formula to calculate the radius is:
 
-- A = arctangent(B)*4
-- R = absolute(D / (sin(A/2)*2) )
+- `A = arctangent(B)*4`
+- `R = absolute(D / (sin(A/2)*2) )`
 
 where:
 
-- B is bulge
-- D is distance from start to end point
-- R is the calculated radius
+- `B` is bulge
+- `D` is distance from start to end point
+- `R` is the calculated radius
 
 Another formula to calculate the radius:
 
@@ -65,14 +65,14 @@ Another formula to calculate the radius:
 
 where:
 
-- B is bulge
-- S is the calculated sagitta
-- d is half chord (half of distance from start to end point)
-- R is the calculated radius
+- `B` is bulge
+- `S` is the calculated sagitta
+- `d` is half chord (half of distance from start to end point)
+- `R` is the calculated radius
 
 Determining direction:
 
-- In: LastPoint and PrevPoint
+- In: `LastPoint` and `PrevPoint`
 - Out: points starting and ending arc 
 
 ```
@@ -90,15 +90,16 @@ else
 
 Calculate center of circle of arc:
 
-- Point Middle = (PrevPoint + LastPoint) /2
-
+- Point `middle = (PrevPoint + LastPoint) /2`
 - `z` - distance from Middle to Center
 - `z = sqrt(sqr(R)-sqr(d)); //d = D/2`
 
-Center is in distance z from Middle in direction perpendicular to line between `startPoint` and `endPoint`
+Center is in distance `z` from `middle` in direction perpendicular to line between `startPoint` and `endPoint`
 
-- `center.X = middle.X - (endPoint.y-startPoint.y)/d*z;`
-- `center.Y = middle.Y + (endPoint.x-startPoint.x)/d*z;`
+```
+center.X = middle.X - (endPoint.y-startPoint.y)/d*z;
+center.Y = middle.Y + (endPoint.x-startPoint.x)/d*z;
+```
 
 ## Font Converters
 
