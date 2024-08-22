@@ -47,13 +47,12 @@ For code to calculate center, radius and included angle you can see the function
 RS_Entity* RS_Polyline::createVertex(const RS_Vector& v, double bulge, bool prepend)
 ```
 
-p.e. the formula to calculate the radius is:
+The formula to calculate the radius is:
 
-A = arctangent(B)*4
+- A = arctangent(B)*4
+- R = absolute(D / (sin(A/2)*2) )
 
-R = absolute(D / (sin(A/2)*2) )
-
-where
+where:
 
 - B is bulge
 - D is distance from start to end point
@@ -64,7 +63,7 @@ Another formula to calculate the radius:
 - `S = B*d`
 - `R = (S*S + d*d) / (2*S)`
 
-where
+where:
 
 - B is bulge
 - S is the calculated sagitta
@@ -93,7 +92,7 @@ Calculate center of circle of arc:
 
 - Point Middle = (PrevPoint + LastPoint) /2
 
-- z - distance from Middle to Center
+- `z` - distance from Middle to Center
 - `z = sqrt(sqr(R)-sqr(d)); //d = D/2`
 
 Center is in distance z from Middle in direction perpendicular to line between `startPoint` and `endPoint`
@@ -127,7 +126,7 @@ _Herhey fonts_ (`*.jhf`) are single line based vector fonts.
 
 ### FontoBene fonts
 
-_FontoBene fonts_ (`*.bene`) are single line based fonts, used in *LibrePCB* (https://librepcb.org).
+_FontoBene fonts_ (`*.bene`) are single line based fonts, used in *LibrePCB* (https://librepcb.org). Font format is derived from LFF font specification.
 
 - Specification: https://github.com/fontobene/fontobene
 - Fonts examples: https://github.com/fontobene/fontobene-fonts/
@@ -139,7 +138,7 @@ _TrueType fonts_ (`*.ttf`) are a filled path based vector fonts.
 
 - TTF to LFF (online): https://librecad.org/ttf2lff
 - `ttf2lff` (offline CLI utility): https://github.com/LibreCAD/LibreCAD/tree/master/tools/ttf2lff
-  - `ttf2lff` (binary for Windows/WINE): https://sourceforge.net/projects/librecad/files/Windows/ttf2lff/
+  - `ttf2lff` (binary for Windows/Wine): https://sourceforge.net/projects/librecad/files/Windows/ttf2lff/
 
 ### Shapefile Index fonts
 
