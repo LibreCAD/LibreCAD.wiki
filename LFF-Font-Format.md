@@ -139,7 +139,7 @@ _FontoBene fonts_ (`*.bene`) are single line based fonts, used in *LibrePCB* (ht
 
 ### TrueType fonts
 
-_TrueType fonts_ (`*.ttf`) are a filled path based vector fonts.
+_TrueType fonts_ (`*.ttf`) are filled path based vector fonts.
 
 - **TTF to LFF** aka `ttf2lff` (online): https://librecad.org/ttf2lff
 - `ttf2lff` (offline CLI utility): https://github.com/LibreCAD/LibreCAD/tree/master/tools/ttf2lff
@@ -147,7 +147,7 @@ _TrueType fonts_ (`*.ttf`) are a filled path based vector fonts.
 
 ### Shapefile Index fonts
 
-_Shapefile Index fonts_ (`*.shx`) are a fonts file used by default in AutoCAD DXF.
+_Shapefile Index fonts_ (`*.shx`) are vector fonts used by default in AutoCAD DXF.
 
 - **SHX to LFF** aka `shx2lff`: https://github.com/Kharabadze/SHX_font_converter (outdated [mirror on SF.net](https://sourceforge.net/p/shx-font-converter/code/ci/master/tree/))
 - Discussions:
