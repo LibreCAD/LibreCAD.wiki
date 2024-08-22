@@ -145,6 +145,7 @@ _Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD already in
   - https://github.com/kamalmostafa/hershey-fonts
 - **JHF to LFF** aka `jhf2lff` (CLI utility): https://github.com/Rallaz/LibreCAD/blob/master/tools/ttf2lff/lfftransform.cpp
 - `jhftool` (Python script): [jhftool.txt](https://github.com/user-attachments/files/16647025/jhftool.txt) (specially for [Mingti-basic.hf.txt](https://github.com/LingDong-/chinese-hershey-font/blob/master/dist/hershey/Mingti-basic.hf.txt), CJK URO and Ext-A font)
+- Hershey Text (Inkscape built-in Hershey fonts editor): https://www.evilmadscientist.com/2015/inkscape-v-0-91/
 - Discussions:
   - https://forum.librecad.org/LibreCAD-quot-lff-quot-fonts-continued-td4807481.html
   - https://forum.librecad.org/LibreCAD-lff-fonts-continued-tp4807481p4834550.html
