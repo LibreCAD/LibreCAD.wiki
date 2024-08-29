@@ -125,7 +125,9 @@ center.Y = middle.Y + (endPoint.x-startPoint.x)/d*z;
 
 LibreCAD distributed with a number of fonts in LFF format, also there are external LFF fonts not included in LibreCAD:
 
-- https://dokuwiki.librecad.org/doku.php/community:fonts
+- https://github.com/LibreCAD/LibreCAD/tree/master/librecad/support/fonts
+  - https://dokuwiki.librecad.org/doku.php/community:fonts
+  - https://docs.librecad.org/en/latest/appx/fonts.html
 - Japanese stroke fonts (bundled in LibreCAD): https://domisan.sakura.ne.jp/article/cadfont/cadfont.html
 - UnifontEX (outlined): https://stgiga.github.io/UnifontEX/#librecad-lff-version-download
 
