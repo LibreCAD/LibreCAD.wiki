@@ -121,6 +121,14 @@ center.X = middle.X - (endPoint.y-startPoint.y)/d*z;
 center.Y = middle.Y + (endPoint.x-startPoint.x)/d*z;
 ```
 
+## LFF Fonts
+
+LibreCAD distributed with a number of fonts in LFF format, also there are external LFF fonts not included in LibreCAD:
+
+- https://dokuwiki.librecad.org/doku.php/community:fonts
+- Japanese stroke fonts (bundled in LibreCAD): https://domisan.sakura.ne.jp/article/cadfont/cadfont.html
+- UnifontEX (outlined): https://stgiga.github.io/UnifontEX/#librecad-lff-version-download
+
 ## Font Converters
 
 There is number of font formats and converters.
@@ -144,7 +152,7 @@ _Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD already in
   - https://emergent.unpythonic.net/software/hershey
   - https://github.com/kamalmostafa/hershey-fonts
 - **JHF to LFF** aka `jhf2lff` (CLI utility): https://github.com/Rallaz/LibreCAD/blob/master/tools/ttf2lff/lfftransform.cpp
-- `jhftool` (Python script): [jhftool.txt](https://github.com/user-attachments/files/16647025/jhftool.txt) (specially for [Mingti-basic.hf.txt](https://github.com/LingDong-/chinese-hershey-font/blob/master/dist/hershey/Mingti-basic.hf.txt), CJK URO and Ext-A font)
+- `jhftool` (Python script): [jhftool.txt](https://github.com/user-attachments/files/16647025/jhftool.txt) (specially for Chinese font [Mingti-basic.hf.txt](https://github.com/LingDong-/chinese-hershey-font/blob/master/dist/hershey/Mingti-basic.hf.txt), CJK URO and Ext-A font)
 - Hershey Text (Inkscape built-in Hershey fonts editor): https://www.evilmadscientist.com/2015/inkscape-v-0-91/
 - Discussions:
   - https://forum.librecad.org/LibreCAD-quot-lff-quot-fonts-continued-td4807481.html
