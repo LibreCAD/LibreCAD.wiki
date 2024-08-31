@@ -10,10 +10,7 @@ There are many CAD blocks distributed by other creators under various licensing 
   - https://wiki.librecad.org/index.php/Part_Libraries
   - https://forum.librecad.org/CAD-templates-blocks-etc-f5708641.html
   - https://github.com/GSStnb/dxfBlocks
-- QCAD resources:
-  - https://www.ribbonsoft.com/en/qcad-add-ons
-  - https://qcad.org/rsforum/viewforum.php?f=51
-  - https://qcad.org/en/tutorial-working-with-the-part-library
 - Other resources
+  - https://www.ribbonsoft.com/en/qcad-add-ons
   - https://ceco.net
   - https://cad-blocks.net
