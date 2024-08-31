@@ -12,8 +12,8 @@ There are many CAD blocks distributed by other creators under various licensing 
   - https://github.com/GSStnb/dxfBlocks
 - QCAD resources:
   - https://www.ribbonsoft.com/en/qcad-add-ons
-  - https://qcad.org/en/tutorial-working-with-the-part-library
   - https://qcad.org/rsforum/viewforum.php?f=51
+  - https://qcad.org/en/tutorial-working-with-the-part-library
 - Other resources
   - https://ceco.net
   - https://cad-blocks.net
