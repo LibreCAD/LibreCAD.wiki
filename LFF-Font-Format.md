@@ -1,7 +1,8 @@
 # LibreCAD Font File explanation.
 
 The header of file is self-documented. Any line
-started with `#` is a comment line.
+started with `#` is a comment line (in comments could be defined some
+font variables and properties).
 
 ```
 # Format:            LibreCAD Font 1
@@ -18,8 +19,8 @@ started with `#` is a comment line.
 ```
 
 Font `Name` value is recommended, but ignored by
-LibreCAD (font file name used in font choosing
-dialogs instead).
+LibreCAD — font file name used in font choosing
+dialogs instead.
 
 Below header, separated with emppty line, is an explanation of a glyph
 definition, and every glyph is separated with empty line.
@@ -54,12 +55,27 @@ C0041
 
 - Line 2 — copy defined char `[0041] A` as a nested block.
 
+> [!NOTE]
+> LFF fonts created by LibreCAD includes hardcoded rhombus ("diamond")
+> shape for `[fffd] �` symbol:
+> 
+> ```
+> [fffd] �
+> 1,0;0,2;1,4;2,2;1,0
+> ```
+>
+> This shape could be changed in LFF font code manually, but LibreCAD will
+> always ignore custom defined shape for `[fffd] �` symbol, and would use
+> hardcoded rhombus instead (other software with LFF fonts support might
+> allow to use custom defined shape for this symbol).
+
 ## Arc Bulge
 
 The bulge is the tangent of 1/4 of the arc angle.
 If bulge is positive the arc included angle is counter-clockwise.
 
-For code to calculate center, radius and included angle you can see the function, in file src/lib/engine/rs_polyline.cpp:
+For code to calculate center, radius and included angle you can see the
+function, in file src/lib/engine/rs_polyline.cpp:
 
 ```
 RS_Entity* RS_Polyline::createVertex(const RS_Vector& v, double bulge, bool prepend)
@@ -114,7 +130,8 @@ Distance from `middle` to Center is `z`:
 
 - `z = sqrt(sqr(R)-sqr(d)); //d = D/2`
 
-Center is distance `z` from `middle` in direction perpendicular to line between `startPoint` and `endPoint`
+Center is distance `z` from `middle` in direction perpendicular to line
+between `startPoint` and `endPoint`:
 
 ```
 center.X = middle.X - (endPoint.y-startPoint.y)/d*z;
@@ -123,7 +140,8 @@ center.Y = middle.Y + (endPoint.x-startPoint.x)/d*z;
 
 ## LFF Fonts
 
-LibreCAD distributed with a number of fonts in LFF format, also there are external LFF fonts not included in LibreCAD:
+LibreCAD distributed with a number of fonts in LFF format, also there are
+external LFF fonts not included in LibreCAD:
 
 - https://github.com/LibreCAD/LibreCAD/tree/master/librecad/support/fonts
   - https://dokuwiki.librecad.org/doku.php/community:fonts
@@ -136,19 +154,23 @@ LibreCAD distributed with a number of fonts in LFF format, also there are extern
 
 There is number of font formats and converters.
 
-DXF files could use various formats, see: https://ezdxf.mozman.at/docs/tools/fonts.html
+DXF files could use various font formats, see: https://ezdxf.mozman.at/docs/tools/fonts.html
 
 ### QCAD fonts
 
-_QCAD fonts_ (`*.cxf`) are single line based vector fonts, used in QCAD (https://qcad.org).
+_QCAD fonts_ (`*.cxf`) are single line based vector fonts, used in
+QCAD (https://qcad.org).
 
 - CXF fonts examples: https://github.com/qcad/qcad/tree/master/fonts
 
-NOTE: LibreCAD supports QCAD fonts by default, and is able to open and save CXF files.
+> [!NOTE]
+> LibreCAD supports QCAD fonts by default, and is able to open and
+> save CXF files.
 
 ### Hershey fonts
 
-_Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD already includes some of Hersheys fonts converted to LFF.
+_Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD
+already includes some of Hersheys fonts converted to LFF.
 
 - Specification: https://coolbutuseless.github.io/package/hershey/articles/hershey-font-format.html
 - JHF fonts examples:
@@ -164,7 +186,9 @@ _Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD already in
 
 ### FontoBene fonts
 
-_FontoBene fonts_ (`*.bene`) are single line based fonts, used in *LibrePCB* (https://librepcb.org). Font format is derived from LFF font specification.
+_FontoBene fonts_ (`*.bene`) are single line based fonts, used in
+*LibrePCB* (https://librepcb.org). Font format is derived from LFF
+font specification.
 
 - Specification: https://github.com/fontobene/fontobene
 - BENE fonts examples: https://github.com/fontobene/fontobene-fonts/
@@ -183,7 +207,8 @@ _TrueType fonts_ (`*.ttf`) are filled path based vector fonts.
 
 ### Shapefile Index fonts
 
-_Shapefile Index fonts_ (`*.shx`) are vector fonts used by default in AutoCAD DXF.
+_Shapefile Index fonts_ (`*.shx`) are vector fonts used by default
+in AutoCAD DXF.
 
 - **SHX to LFF** aka `shx2lff`: https://github.com/Kharabadze/SHX_font_converter (outdated [mirror on SF.net](https://sourceforge.net/p/shx-font-converter/code/ci/master/tree/))
 - SHX to Hershey aka `shx2jhf`: https://github.com/tatarize/shxparser
