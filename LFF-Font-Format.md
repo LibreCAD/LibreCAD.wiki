@@ -129,7 +129,8 @@ LibreCAD distributed with a number of fonts in LFF format, also there are extern
   - https://dokuwiki.librecad.org/doku.php/community:fonts
   - https://docs.librecad.org/en/latest/appx/fonts.html
 - Japanese stroke fonts (bundled in LibreCAD): https://domisan.sakura.ne.jp/article/cadfont/cadfont.html
-- UnifontEX (outlined): https://stgiga.github.io/UnifontEX/#librecad-lff-version-download
+- UnifontEX (outlined font): https://stgiga.github.io/UnifontEX/#librecad-lff-version-download
+- Simple stencil font: https://github.com/blackjetrock/librecadfonts
 
 ## Font Converters
 
