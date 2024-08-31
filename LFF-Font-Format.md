@@ -30,10 +30,10 @@ definition, and every glyph is separated with empty line.
 1.0800,2.5500;4.7300,2.5500
 ```
 
-- Line 1 — UTF-8 code + letter/symbol
+- Line 1 — UTF-8 code + letter/symbol;
 - Line 2 & 3 — sequence like polyline vertex with `;` separating vertex
 and `,` separating X and Y coords of single vertex/point. One polyline
-definition in each line of text
+definition in each line of text.
 
 ```
 [0066] f
@@ -44,7 +44,7 @@ definition in each line of text
 - Line 2 — sequence like polyline vertex with `;` separating vertex
 and `,` separating X and Y coords of single vertex/point. If there
 is a third field prefixed with `A` this field is a polyline bulge
-(the tangent of 1/4 of the arc angle)
+(the tangent of 1/4 of the arc angle).
 
 ```
 [00C1] Á
@@ -52,7 +52,7 @@ C0041
 2.000000,9.0000,4.0000,10.0000
 ```
 
-- Line 2 — copy defined char 0041 "A" as a nested block
+- Line 2 — copy defined char `[0041] A` as a nested block.
 
 ## Arc Bulge
 
