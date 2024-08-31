@@ -9,7 +9,13 @@ There are many CAD blocks distributed by other creators under various licensing 
 - LibreCAD resources:
   - https://wiki.librecad.org/index.php/Part_Libraries
   - https://forum.librecad.org/CAD-templates-blocks-etc-f5708641.html
+  - https://github.com/LibreCAD/Resources/tree/master/templates/dellus
   - https://github.com/GSStnb/dxfBlocks
+  - https://github.com/aboettger/LibreCADLibraries
+  - https://github.com/Bollos00/DXF-ElectronicComponentsLibrary
+  - https://github.com/gutierrezps/simbolos-nbr-5444
+  - https://github.com/brico-labs/LibreCAD_elementos ([mirror](https://github.com/salvari/LibreCAD_elements))
+
 - Other resources
   - https://www.ribbonsoft.com/en/qcad-add-ons
   - https://ceco.net
