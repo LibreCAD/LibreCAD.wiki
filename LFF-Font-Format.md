@@ -56,7 +56,7 @@ C0041
 - Line 2 — copy defined char `[0041] A` as a nested block.
 
 > [!NOTE]
-> LFF fonts created by LibreCAD may includes hardcoded rhombus ("diamond")
+> LFF fonts created by LibreCAD may include hardcoded rhombus ("diamond")
 > shape for `[fffd] �` symbol:
 > 
 > ```
