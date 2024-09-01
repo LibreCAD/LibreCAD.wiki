@@ -20,5 +20,4 @@ There are many CAD blocks distributed by other creators under various licensing 
 - Other resources
   - https://www.ribbonsoft.com/en/qcad-add-ons
   - https://ceco.net
-  - https://cad-blocks.net
   - https://www.cadforum.cz/catalog_en/?cat=79
