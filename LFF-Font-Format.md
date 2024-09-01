@@ -210,6 +210,7 @@ _TrueType fonts_ (`*.ttf`) are filled path based vector fonts.
 _Shapefile Index fonts_ (`*.shx`) are vector fonts used by default
 in AutoCAD DXF.
 
+- Specification: http://docs.autodesk.com/ACD/2011/ENU/filesACG/WS73099cc142f4875513fb5cd10c4aa30d6b-7f3c.htm
 - **SHX to LFF** aka `shx2lff`: https://github.com/Kharabadze/SHX_font_converter (outdated [mirror on SF.net](https://sourceforge.net/p/shx-font-converter/code/ci/master/tree/))
 - SHX to Hershey aka `shx2jhf`: https://github.com/tatarize/shxparser
 - SHX fonts examples:
