@@ -75,14 +75,14 @@ The bulge is the tangent of 1/4 of the arc angle.
 If bulge is positive the arc included angle is counter-clockwise.
 
 For code to calculate center, radius and included angle you can see the
-function, in file `librecad/src/lib/engine/rs_polyline.cpp`:
+function, in file [`src/lib/engine/rs_polyline.cpp`](https://github.com/LibreCAD/LibreCAD/blob/master/librecad/src/lib/engine/rs_polyline.cpp):
 
 ```C++
 RS_Entity* RS_Polyline::createVertex(const RS_Vector& v, double bulge, bool prepend)
 ```
 
 > [!NOTE]
-> In latest `master` branch [`librecad/src/lib/engine/rs_polyline.cpp`](https://github.com/LibreCAD/LibreCAD/blob/master/librecad/src/lib/engine/rs_polyline.cpp) Arc Bulge code changed to:
+> In latest `master` branch  Arc Bulge code changed to:
 >
 > ```C++
 > std::unique_ptr<RS_Entity> RS_Polyline::createVertex(const RS_Vector& v, double bulge, bool prepend)
