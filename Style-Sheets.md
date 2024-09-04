@@ -1,7 +1,7 @@
 ## Styles
 
 > [!NOTE]
-> Here is a list of realted issue discussions on Style Sheet use for theming LibreCAD:
+> Here is a list of related issues/discussions on Style Sheet use for theming LibreCAD:
 >
 > - [Poor visibility of UI when using dark UI theme](https://github.com/LibreCAD/LibreCAD/issues/1144) #1144
 > - [Strange window appears when program is closed when using QSS](https://github.com/LibreCAD/LibreCAD/issues/1794) #1794
