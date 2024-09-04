@@ -1,4 +1,12 @@
 ## Styles
+
+> [!NOTE]
+> Here is a list of realted issue discussions on Style Sheet use for theming LibreCAD:
+>
+> - [Poor visibility of UI when using dark UI theme](https://github.com/LibreCAD/LibreCAD/issues/1144) #1144
+> - [Strange window appears when program is closed when using QSS](https://github.com/LibreCAD/LibreCAD/issues/1794) #1794
+> - [LibreCAD theme conflicting](https://github.com/LibreCAD/LibreCAD/issues/1278) #1278
+
 In "Widget Options" you can choose a style; the style list is dependent on your operating system and the version of Qt used to build LibreCAD. For example on Windows 7 and using Qt 5 the list is: `("Windows", "WindowsXP", "WindowsVista", "Fusion")`
 
 http://blog.qt.io/blog/2012/10/30/cleaning-up-styles-in-qt5-and-adding-fusion/
