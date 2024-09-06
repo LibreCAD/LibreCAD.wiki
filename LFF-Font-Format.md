@@ -179,8 +179,10 @@ QCAD (https://qcad.org).
 - CXF fonts examples: https://github.com/qcad/qcad/tree/master/fonts
 
 > [!NOTE]
-> LibreCAD Font File Specification is derived in a part from the QCAD
-> fonts format. And LibreCAD is able to open and save CXF files.
+> LibreCAD Font File format is derived in a part from the QCAD
+> fonts format.
+>
+> And LibreCAD is able to open and save CXF files natively.
 
 ### Hershey fonts
 
