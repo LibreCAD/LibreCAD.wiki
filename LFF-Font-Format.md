@@ -227,8 +227,9 @@ in AutoCAD DXF.
 
 - Specification: http://docs.autodesk.com/ACD/2011/ENU/filesACG/WS73099cc142f4875513fb5cd10c4aa30d6b-7f3c.htm
 - **SHX to LFF** aka `shx2lff`: https://github.com/Kharabadze/SHX_font_converter (outdated [mirror on SF.net](https://sourceforge.net/p/shx-font-converter/code/ci/master/tree/))
-  > [!NOTE]
-  > This converter code might has potential CVE issues, see [#1244](https://github.com/LibreCAD/LibreCAD/issues/1244#issuecomment-2304559401).
+> [!NOTE]
+> This converter code might has potential CVE issues, see [#1244](https://github.com/LibreCAD/LibreCAD/issues/1244#issuecomment-2304559401).
+
 - SHX to Hershey aka `shx2jhf`: https://github.com/tatarize/shxparser
 - SHX fonts examples:
   - https://blog.draftsperson.net/iso3098b-shx-font-for-autocad/
