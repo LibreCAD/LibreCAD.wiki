@@ -1,4 +1,8 @@
-# LibreCAD Font File explanation.
+# LibreCAD Font File
+
+Here are LFF specification and list of utilities used to work with LFF and other fonts.
+
+## LFF Specification
 
 The header of file is self-documented. Any line
 started with `#` is a comment line (in comments could be defined some
@@ -69,7 +73,7 @@ C0041
 > hardcoded rhombus instead (other software with LFF fonts support might
 > allow to use custom defined shape for this symbol).
 
-## Arc Bulge
+### Arc Bulge
 
 The bulge is the tangent of 1/4 of the arc angle.
 If bulge is positive the arc included angle is counter-clockwise.
