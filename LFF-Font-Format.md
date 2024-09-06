@@ -1,8 +1,8 @@
-# LibreCAD Font File
+Here are the LFF specification, the list of ready to use LFF fonts,
+and the list of utilities and converters used to work with LFF and
+other font formats.
 
-Here are LFF specification and list of utilities used to work with LFF and other fonts.
-
-## LFF Specification
+## LibreCAD Font File Specification
 
 The header of file is self-documented. Any line
 started with `#` is a comment line (in comments could be defined some
