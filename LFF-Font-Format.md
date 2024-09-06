@@ -176,7 +176,7 @@ QCAD (https://qcad.org).
 
 ### Hershey fonts
 
-_Herhey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD
+_Hershey fonts_ (`*.jhf`) are single line based vector fonts. LibreCAD
 already includes some of Hersheys fonts converted to LFF.
 
 - Specification: https://coolbutuseless.github.io/package/hershey/articles/hershey-font-format.html
