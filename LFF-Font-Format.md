@@ -1,3 +1,5 @@
+**LFF** is abbreviation and file extension name of the **LibreCAD Font File** (`.lff`).
+
 Here are the LFF specification, the list of ready to use LFF fonts,
 and the list of utilities and converters used to work with LFF and
 other font formats.
