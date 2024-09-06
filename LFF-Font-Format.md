@@ -13,7 +13,7 @@ font variables and properties).
 # LetterSpacing:     3
 # WordSpacing:       6.75
 # LineSpacingFactor: 1
-# Created:           
+# Created:           {author_name}
 # Last modified:     {YYYY-MM-DD}
 # License:           {license_name}
 ```
