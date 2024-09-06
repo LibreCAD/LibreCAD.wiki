@@ -62,18 +62,20 @@ C0041
 - Line 2 — copy defined char `[0041] A` as a nested block.
 
 > [!NOTE]
-> LFF fonts created by LibreCAD may include hardcoded rhombus ("diamond")
-> shape for `[fffd] �` symbol:
+> LFF fonts created by and for LibreCAD may include hardcoded rhombus
+> ("diamond") shape for `[fffd] �` symbol:
 > 
 > ```
 > [fffd] �
 > 1,0;0,2;1,4;2,2;1,0
 > ```
 >
-> This shape could be changed in LFF font code manually, but LibreCAD will
-> always ignore custom defined shape for `[fffd] �` symbol, and would use
-> hardcoded rhombus instead (other software with LFF fonts support might
-> allow to use custom defined shape for this symbol).
+> This shape could be changed in LFF font code manually, but LibreCAD
+> will always ignore custom defined shape for `[fffd] �` symbol,
+> and would use hardcoded rhombus instead (other software with
+> LFF fonts support might allow to use custom defined shape for this
+> symbol though, see [#1835](https://github.com/LibreCAD/LibreCAD/issues/1835)
+> and [#1839](https://github.com/LibreCAD/LibreCAD/pull/1839)).
 
 ### Arc Bulge
 
