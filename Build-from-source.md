@@ -55,6 +55,8 @@ make
 
 as described in section [Generic Unix Users](#generic-unix).
 
+The executable is generated at __unix/librecad__
+
 ## openSUSE
 
 - `zypper in boost-devel freeglut-devel gcc make`
