@@ -35,25 +35,32 @@ When you want to update:
 
 ## Debian, Ubuntu and other derivatives
 
-
-Make sure you have the Qt development packages installed. To install Qt version 5, run the following commands:
+- Install
 
 ```bash
-$ sudo apt-get install g++ gcc make git-core qtbase5-dev libqt5svg5-dev\
- qttools5-dev qtchooser qttools5-dev-tools libmuparser-dev librsvg2-bin\
- libboost-dev libfreetype6-dev libicu-dev pkg-config qt5-default
+$ apt install g++ gcc make git-core qtchooser libmuparser-dev librsvg2-bin libboost-dev libfreetype6-dev libicu-dev pkg-config
+```
+
+* Building with Qt5:
+- Install
+```bash
+$ apt install qtbase5-dev libqt5svg5-dev qttools5-dev qttools5-dev-tools qt5-default
 ```
 
 You also have to either install the qt5-default package (```apt-get install qt5-default```) or use qtchooser prior to running qmake (e.g., ```qtchooser -qt5```).
 
-After the installation of dependency packages, download the LibreCAD source from the official [LibreCAD repository](https://github.com/LibreCAD/LibreCAD), and run the following commands in the top folder of the downloaded LibreCAD source code:
+* Building with Qt6:
+- Install
+You need install qt6 packages or download and run [on-line](https://download.qt.io/official_releases/online_installers/qt-online-installer-linux-x64-online.run) installer for Qt6.
+
+After the installation of dependency packages, download the LibreCAD source from the official [LibreCAD repository](https://github.com/LibreCAD/LibreCAD).
+
+Then run the following commands in the folder of the downloaded LibreCAD source code:
 
 ```bash
 qmake -r
 make
 ```
-
-as described in section [Generic Unix Users](#generic-unix).
 
 The executable is generated at __unix/librecad__
 
