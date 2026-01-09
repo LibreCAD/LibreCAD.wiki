@@ -64,11 +64,11 @@ or download and run [on-line](https://download.qt.io/official_releases/online_in
 Then run the following commands in the folder of the LibreCAD source code:
 
 ```bash
-qmake -r
+qmake6 -r
 make
 ```
 
-The executable is generated at __unix/librecad__
+Work directory with all files is generated at __unix/librecad__
 
 ## openSUSE
 
