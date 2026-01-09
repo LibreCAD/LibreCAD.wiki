@@ -12,15 +12,15 @@ https://github.com/LibreCAD/LibreCAD/wiki/Git-and-GitHub
 If you will not be making changes to the code:
 
 1. create a folder for repositories
-2. open a terminal
-3. `cd repositories_folder`
-4. `git clone https://github.com/LibreCAD/LibreCAD.git`
+2. open a terminal in this folder
+3. `git clone https://github.com/LibreCAD/LibreCAD.git`
 
 When you want to update:
 
-1. open a terminal
-2. `cd cloned_repository_folder`
-3. `git pull -r`
+1. open a terminal in repositories folder
+2. `git pull -r`
+
+And you can download the LibreCAD source from the official [LibreCAD repository](https://github.com/LibreCAD/LibreCAD).
 
 
 **Table of Contents**
@@ -29,9 +29,9 @@ When you want to update:
 2. [openSUSE](#opensuse)
 3. [Red Hat and similar distributions](#red-hat-and-similar-distributions)
 4. [FreeBSD](#freebsd)
-5. [Windows](#windows)
-6. [Generic Unix](#generic-unix)
-7. [macOS](#macos)
+5. [Generic Unix](#generic-unix)
+6. [macOS](#macos)
+7. [Windows](#windows)
 
 ## Debian, Ubuntu and other derivatives
 
@@ -43,6 +43,7 @@ $ apt install g++ gcc make git-core qtchooser libmuparser-dev librsvg2-bin libbo
 
 * Building with Qt5:
 - Install
+
 ```bash
 $ apt install qtbase5-dev libqt5svg5-dev qttools5-dev qttools5-dev-tools qt5-default
 ```
@@ -51,11 +52,10 @@ You also have to either install the qt5-default package (```apt-get install qt5-
 
 * Building with Qt6:
 - Install
-You need install qt6 packages or download and run [on-line](https://download.qt.io/official_releases/online_installers/qt-online-installer-linux-x64-online.run) installer for Qt6.
 
-After the installation of dependency packages, download the LibreCAD source from the official [LibreCAD repository](https://github.com/LibreCAD/LibreCAD).
+You need install qt6 packages with 'apt' or download and run [on-line](https://download.qt.io/official_releases/online_installers/qt-online-installer-linux-x64-online.run) installer for Qt6.
 
-Then run the following commands in the folder of the downloaded LibreCAD source code:
+Then run the following commands in the folder of the LibreCAD source code:
 
 ```bash
 qmake -r
@@ -137,33 +137,6 @@ qmake-qt4 -r && make
 
 The executable is generated at __unix/librecad__
 
-## Windows
-
-Building steps are also given at our wiki page:
-
-[LibreCAD Installation from Source](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source)
-
-A sample build batch file is included as scripts/build-windows.bat. If successful, this building script generates a Windows installer file using [NSIS](http://nsis.sourceforge.net/Main_Page). 
-
-- Download the [MinGW version](http://download.qt.io/official_releases/qt/5.8/5.8.0/qt-opensource-windows-x86-mingw530-5.8.0.exe.mirrorlist) of Qt from http://www.qt.io/download-open-source/
-
-- Download boost, from https://sourceforge.net/projects/boost/files/boost/
-- unzip into C:\boost\, for example C:\boost\1_60_0 (in this directory you will find boost root directory, INSTALL, index, Jamroot etc.. etc).
-
-Start Qt Creator and load LibreCAD.pro, from the build menu select "Build All".
-
-### Visual Studio 2013+
-
-* Follow all of the instructions for [building LibreCAD 2.0 on Windows](https://wiki.librecad.org/index.php?title=Build_from_source#Building_LibreCAD_2.0_on_Windows). The steps for "Building LibreCAD in Qt-Creator" may be omitted.
-* Install the appropriate [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools-19123) plugin for your version of Visual Studio. 
-* [RTFM](https://doc.qt.io/qtvstools/qtvstools-managing-projects.html). Set it up. 
-* Qt VS Tools > Open Qt Project File > librecad.pro 
-* Build
-
-Any future changes needed for the Visual Studio project files, should instead be made in the Qt .pro project files.  If you are planning to contribute, please do not check any of the Visual Studio project files in.  They will contain the personalized settings from your "custom.pro".
-
-### Windows Building from Command Line
-__scripts/build-windows.bat__ batch file for automatic building is supplied. Read [Building Windows by command line](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source#Building_Windows_by_command_line) for more details.
 
 ## Generic Unix
 
@@ -321,3 +294,32 @@ cd LibreCAD
 ```
 
 This creates an executable "LibreCAD.app/Contents/MacOS/LibreCAD" and package "LibreCAD.dmg".
+
+
+## Windows
+
+Building steps are also given at our wiki page:
+
+[LibreCAD Installation from Source](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source)
+
+A sample build batch file is included as scripts/build-windows.bat. If successful, this building script generates a Windows installer file using [NSIS](http://nsis.sourceforge.net/Main_Page). 
+
+- Download the [MinGW version](http://download.qt.io/official_releases/qt/5.8/5.8.0/qt-opensource-windows-x86-mingw530-5.8.0.exe.mirrorlist) of Qt from http://www.qt.io/download-open-source/
+
+- Download boost, from https://sourceforge.net/projects/boost/files/boost/
+- unzip into C:\boost\, for example C:\boost\1_60_0 (in this directory you will find boost root directory, INSTALL, index, Jamroot etc.. etc).
+
+Start Qt Creator and load LibreCAD.pro, from the build menu select "Build All".
+
+### Visual Studio 2013+
+
+* Follow all of the instructions for [building LibreCAD 2.0 on Windows](https://wiki.librecad.org/index.php?title=Build_from_source#Building_LibreCAD_2.0_on_Windows). The steps for "Building LibreCAD in Qt-Creator" may be omitted.
+* Install the appropriate [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools-19123) plugin for your version of Visual Studio. 
+* [RTFM](https://doc.qt.io/qtvstools/qtvstools-managing-projects.html). Set it up. 
+* Qt VS Tools > Open Qt Project File > librecad.pro 
+* Build
+
+Any future changes needed for the Visual Studio project files, should instead be made in the Qt .pro project files.  If you are planning to contribute, please do not check any of the Visual Studio project files in.  They will contain the personalized settings from your "custom.pro".
+
+### Windows Building from Command Line
+__scripts/build-windows.bat__ batch file for automatic building is supplied. Read [Building Windows by command line](http://wiki.librecad.org/index.php/LibreCAD_Installation_from_Source#Building_Windows_by_command_line) for more details.
