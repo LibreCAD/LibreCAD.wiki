@@ -38,7 +38,7 @@ And you can download the LibreCAD source from the official [LibreCAD repository]
 - Install
 
 ```bash
-$ apt install g++ gcc make git-core qtchooser libmuparser-dev librsvg2-bin libboost-dev libfreetype6-dev libicu-dev pkg-config
+$ apt install g++ gcc make cmake git-core qtchooser libmuparser-dev librsvg2-bin libboost-dev libfreetype6-dev libicu-dev pkg-config libgl-dev libxcb-cursor0 libssl-dev libssl3 imagemagick libfuse2 rsync
 ```
 
 * Building with Qt5:
@@ -53,7 +53,13 @@ You also have to either install the qt5-default package (```apt-get install qt5-
 * Building with Qt6:
 - Install
 
-You need install qt6 packages with 'apt' or download and run [on-line](https://download.qt.io/official_releases/online_installers/qt-online-installer-linux-x64-online.run) installer for Qt6.
+You need install qt6 packages:
+
+```bash
+$ apt install qmake6 qt6-base-dev qt6-declarative-dev qt6-image-formats-plugin-pdf qt6-pdf-dev linguist-qt6 qt6-svg-dev libqt6svgwidgets6 qt6-l10n-tools qt6-wayland-dev qt6-tools-dev
+```
+
+or download and run [on-line](https://download.qt.io/official_releases/online_installers/qt-online-installer-linux-x64-online.run) installer for Qt6.
 
 Then run the following commands in the folder of the LibreCAD source code:
 
