@@ -68,7 +68,7 @@ qmake6 -r
 make
 ```
 
-Work directory with all files is generated at __unix__.
+The executable is generated at __unix/librecad__
 
 ## openSUSE
 
