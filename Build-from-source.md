@@ -183,7 +183,7 @@ cd LibreCAD
 
 Run `qmake`. Note that during the installation step above (`brew install qt5`), the binaries have not been linked to `/usr/local`, so in order to use `qmake`, you can either
 
-* use the full path (e.g. `/usr/local/Cellar/qt5/5.7.0/bin/qmake`), or
+* use the full path (e.g. `/opt/homebrew/opt/qt@5/bin/qmake`), or
 * run `brew link qt5 --force`, which will allow you to simply write `qmake` at the prompt.
 
 ```bash
