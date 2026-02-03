@@ -17,6 +17,6 @@ Most linux based operating systems have packages:
 
 -   [Arch Linux](https://www.archlinux.org/packages/community/x86_64/librecad/)
 -   [Debian / Ubuntu](https://launchpad.net/~librecad-dev)
--   [Fedora](https://apps.fedoraproject.org/packages/librecad)
+-   [Fedora](https://packages.fedoraproject.org/search?query=librecad)
 -   [Gentoo](https://packages.gentoo.org/packages/media-gfx/librecad)
 -   [OpenSUSE](https://software.opensuse.org/package/librecad)
